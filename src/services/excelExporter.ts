@@ -1,5 +1,6 @@
 import * as XLSX from 'xlsx';
 import { Facility, IndustryRow, WeeklyRow } from '../types';
+import { maskCccd } from '../utils/cccdMask';
 import { TEAM_LIST } from './dataAggregator';
 
 export function exportIndustryMatrixToExcel(data: IndustryRow[], filename = 'Bao_Cao_Nganh_Nghe_QLTT_An_Giang.xlsx') {
@@ -93,7 +94,7 @@ export function exportFacilitiesToExcel(facilities: Facility[], filename = 'Danh
     'Tên bảng hiệu': f.signboardName || '',
     'Người đại diện': f.representative || '',
     'Chức vụ': f.position || '',
-    'CCCD/CMND': f.cccd || '',
+    'CCCD/CMND (Đã mã hóa)': maskCccd(f.cccd),
     'Điện thoại': f.phone || '',
     'Mã số thuế': f.mst || '',
     'Số GCN ĐKKD': f.bLicenseNo || '',

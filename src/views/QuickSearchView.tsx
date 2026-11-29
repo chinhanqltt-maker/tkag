@@ -3,6 +3,7 @@ import { Facility } from '../types';
 import { TEAM_LIST } from '../services/dataAggregator';
 import { CccdQrScanner, ParsedCccdData } from '../components/CccdQrScanner';
 import { FacilityModal } from '../components/FacilityModal';
+import { MaskedCccd, maskCccd } from '../utils/cccdMask';
 import {
   Search,
   Camera,
@@ -77,7 +78,7 @@ export const QuickSearchView: React.FC<QuickSearchViewProps> = ({ facilities }) 
       `• Tên cơ sở: ${f.registeredName}\n` +
       `• Bảng hiệu: ${f.signboardName || '---'}\n` +
       `• Đại diện: ${f.representative || '---'} (${f.position || 'Chủ HKD'})\n` +
-      `• CCCD/CMND: ${f.cccd || '---'}\n` +
+      `• CCCD/CMND: ${maskCccd(f.cccd) || '---'}\n` +
       `• MST: ${f.mst || '---'}\n` +
       `• SĐT: ${f.phone || '---'}\n` +
       `• Địa chỉ: ${f.fullAddress || '---'}\n` +
@@ -371,7 +372,7 @@ export const QuickSearchView: React.FC<QuickSearchViewProps> = ({ facilities }) 
 
               <div>
                 <span className="text-slate-500">Số CCCD/CMND: </span>
-                <strong className="font-mono text-slate-900 dark:text-white">{f.cccd || '---'}</strong>
+                <MaskedCccd cccd={f.cccd} className="font-bold text-slate-900 dark:text-white" />
               </div>
 
               <div>

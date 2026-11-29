@@ -86,8 +86,8 @@ export const IndustryReportView: React.FC<IndustryReportViewProps> = ({
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
         <div>
           <div className="flex items-center gap-2">
-            <span className="text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-blue-100 dark:bg-blue-900/40 text-blue-800 dark:text-blue-300">
-              Sheet Công Thức ( BC)
+            <span className="text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-100 dark:bg-emerald-900/40 text-emerald-800 dark:text-emerald-300">
+              Tổng Hợp Động Theo Từng Đội (D2 - D12)
             </span>
             <span className="text-xs text-slate-500">Phân loại theo ngành nghề & Đội QLTT</span>
           </div>

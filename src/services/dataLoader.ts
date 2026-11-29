@@ -3,9 +3,10 @@ import { Facility, IndustryRow, WeeklyRow } from '../types';
 import industrySummaryData from '../data/industrySummary.json';
 import weeklySummaryData from '../data/weeklySummary.json';
 import facilitiesAllData from '../data/facilitiesAll.json';
+import { buildIndustrySummary, STANDARD_INDUSTRIES } from './dataAggregator';
 
 const SPREADSHEET_ID = '1p9hd2pd_X85W76bLyj6iNifzTTQ7OXCV8bHAwCKbSEs';
-const STORAGE_KEY = 'TKAG_QLTT_DATA_V2';
+const STORAGE_KEY = 'TKAG_QLTT_DATA_V3';
 
 export interface AppDataStore {
   facilities: Facility[];
@@ -21,16 +22,24 @@ export function loadInitialData(): AppDataStore {
     try {
       const parsed = JSON.parse(cached);
       if (parsed.facilities && parsed.facilities.length > 0) {
-        return parsed;
+        // Automatically ensure industrySummary is built from facility records
+        const dynamicSummary = buildIndustrySummary(parsed.facilities);
+        return {
+          ...parsed,
+          industrySummary: dynamicSummary
+        };
       }
     } catch (e) {
       console.warn('Failed to parse cached data, falling back to embedded', e);
     }
   }
 
+  const facilities = facilitiesAllData as Facility[];
+  const dynamicSummary = buildIndustrySummary(facilities);
+
   return {
-    facilities: facilitiesAllData as Facility[],
-    industrySummary: industrySummaryData as IndustryRow[],
+    facilities,
+    industrySummary: dynamicSummary.length > 0 ? dynamicSummary : (industrySummaryData as IndustryRow[]),
     weeklySummary: weeklySummaryData as WeeklyRow[],
     lastUpdated: new Date().toLocaleString('vi-VN'),
     source: 'BUILTIN'
@@ -47,9 +56,10 @@ export function saveToCache(store: AppDataStore) {
 
 export function resetCache(): AppDataStore {
   localStorage.removeItem(STORAGE_KEY);
+  const facilities = facilitiesAllData as Facility[];
   return {
-    facilities: facilitiesAllData as Facility[],
-    industrySummary: industrySummaryData as IndustryRow[],
+    facilities,
+    industrySummary: buildIndustrySummary(facilities),
     weeklySummary: weeklySummaryData as WeeklyRow[],
     lastUpdated: new Date().toLocaleString('vi-VN'),
     source: 'BUILTIN'
@@ -64,7 +74,6 @@ export async function syncFromGoogleSheets(
 
   const exportUrl = `https://docs.google.com/spreadsheets/d/${sheetId}/export?format=xlsx`;
   
-  // Try fetching via direct fetch or CORS proxy if needed
   let buffer: ArrayBuffer;
   try {
     const res = await fetch(exportUrl);
@@ -78,7 +87,7 @@ export async function syncFromGoogleSheets(
     buffer = await res.arrayBuffer();
   }
 
-  if (onProgress) onProgress('Đang giải mã các sheet dữ liệu...');
+  if (onProgress) onProgress('Đang quét và đồng bộ dữ liệu từng Đội QLTT...');
   const store = parseWorkbookArrayBuffer(buffer, 'GOOGLE_SHEETS');
   saveToCache(store);
   return store;
@@ -98,37 +107,7 @@ export function parseWorkbookArrayBuffer(
   const wb = XLSX.read(buffer, { type: 'array' });
   const teamNames = ['Đội 2', 'Đội 3', 'Đội 4', 'Đội 5', 'Đội 6', 'Đội 7', 'Đội 8', 'Đội 9', 'Đội 10', 'Đội 11', 'Đội 12'];
 
-  // 1. Industry summary
-  const industrySummary: IndustryRow[] = [];
-  const bcWs = wb.Sheets['Công Thức ( BC)'];
-  if (bcWs) {
-    const bcData: any[][] = XLSX.utils.sheet_to_json(bcWs, { header: 1 });
-    for (let r = 6; r <= 50; r++) {
-      const row = bcData[r];
-      if (!row) continue;
-      const code = row[0] !== undefined && row[0] !== null ? String(row[0]).trim() : '';
-      const name = row[1] !== undefined && row[1] !== null ? String(row[1]).trim() : '';
-      if (!name) continue;
-
-      const teamCounts: Record<string, number> = {};
-      for (let c = 2; c <= 12; c++) {
-        const tName = teamNames[c - 2];
-        teamCounts[tName] = typeof row[c] === 'number' ? row[c] : (parseInt(row[c], 10) || 0);
-      }
-      const total = typeof row[13] === 'number' ? row[13] : (parseInt(row[13], 10) || 0);
-
-      industrySummary.push({
-        row: r,
-        code,
-        name,
-        isCategoryHeader: code === '' && (name === 'Tổ chức' || name === 'Cá nhân' || name === 'TCCN'),
-        teams: teamCounts,
-        total
-      });
-    }
-  }
-
-  // 2. Weekly summary
+  // 1. Weekly summary (Từ sheet Số liệu thống kê)
   const weeklySummary: WeeklyRow[] = [];
   const stWs = wb.Sheets['Số liệu thống kê'];
   if (stWs) {
@@ -162,7 +141,7 @@ export function parseWorkbookArrayBuffer(
     }
   }
 
-  // 3. Facilities
+  // 2. Facilities: TRÍCH XUẤT TRỰC TIẾP TỪNG ĐỘI (D2..D12) VỚI CƠ CHẾ DYNAMIC HEADER MAPPING
   const facilities: Facility[] = [];
   const teamSheets = [
     { sheet: 'D2', team: 'Đội 2' },
@@ -186,47 +165,117 @@ export function parseWorkbookArrayBuffer(
       const ws = wb.Sheets[sheet];
       if (!ws) return;
       const data: any[][] = XLSX.utils.sheet_to_json(ws, { header: 1 });
+      if (data.length < 2) return;
+
+      const row0 = data[0] || [];
+      const row1 = data[1] || [];
+
+      // Helper tìm cột linh hoạt theo từ khóa header
+      const findCol = (keywords: string[], minC = 0, maxC = 85) => {
+        for (let c = minC; c < Math.min(row0.length, maxC); c++) {
+          const h0 = String(row0[c] || '').toLowerCase();
+          const h1 = String(row1[c] || '').toLowerCase();
+          for (const kw of keywords) {
+            if (h0.includes(kw) || h1.includes(kw)) return c;
+          }
+        }
+        return -1;
+      };
+
+      const colType = findCol(['tổ chức / cá nhân', 'tổ chức/cá nhân', 'tổ chức']);
+      const colSignboard = findCol(['tên bảng hiệu']);
+      const colRegName = findCol(['tên tổ chức/hkd', 'tên tổ chức/hộ kinh doanh', 'tên tổ chức']);
+      const colRep = findCol(['người đại diện']);
+      const colPosition = findCol(['chức vụ', 'chức danh']);
+      const colBirth = findCol(['ngày tháng năm sinh', 'năm sinh']);
+      const colCccd = findCol(['cmnd/cccd', 'cccd', 'cmnd']);
+      const colPhone = findCol(['điện thoại']);
+      const colBusinessLines = findCol(['ngành nghề']);
+      const colMst = findCol(['mst', 'mã số thuế']);
+      const colWard = findCol(['phường/xã', 'phường xã', 'địa bàn']);
+      const colOffArea = findCol(['công chức quản lý địa bàn', 'quản lý địa bàn']);
+      const colOffInput = findCol(['công chức nhập liệu', 'nhập liệu']);
+      const colSurveyWeek = findCol(['tuần thống kê', 'tuần']);
+      const colSurveyType = findCol(['thống kê']);
+      const colNote = findCol(['ghi chú']);
+      const colStatus = findCol(['tình trạng']);
+
+      // Map cột ngành nghề động theo tên header
+      const industryColMap: { col: number; name: string }[] = [];
+      for (let c = 35; c < row0.length; c++) {
+        const h = String(row0[c] || '').trim();
+        if (!h) continue;
+        const hLower = h.toLowerCase();
+        if (hLower.includes('công chức') || hLower.includes('địa bàn') || hLower.includes('nhập liệu') ||
+            hLower.includes('tuần') || hLower.includes('thống kê') || hLower.includes('ghi chú') ||
+            hLower.includes('tình trạng') || hLower.includes('hàm') || hLower.includes('đội')) {
+          continue;
+        }
+        industryColMap.push({ col: c, name: h });
+      }
+
+      let countForTeam = 0;
       for (let r = 2; r < data.length; r++) {
         const row = data[r];
         if (!row || row.length === 0) continue;
 
-        const signboardName = String(row[2] || '').trim();
-        const registeredName = String(row[3] || '').trim();
-        const representative = String(row[4] || '').trim();
+        const signboardName = colSignboard >= 0 ? String(row[colSignboard] || '').trim() : '';
+        const registeredName = colRegName >= 0 ? String(row[colRegName] || '').trim() : (colSignboard >= 0 ? signboardName : '');
+        const representative = colRep >= 0 ? String(row[colRep] || '').trim() : '';
         const fullAddress = row[32] ? String(row[32]).trim() : '';
-        const mst = row[13] ? String(row[13]).trim() : '';
-        const facilityTypeRaw = String(row[1] || '').trim();
+        const mst = colMst >= 0 ? String(row[colMst] || '').trim() : '';
+        const facilityTypeRaw = colType >= 0 ? String(row[colType] || '').trim() : '';
+
+        // Bỏ qua dòng tiêu đề hoặc chú thích
+        const col0Str = String(row[0] || '').trim();
+        if (col0Str.includes('ANH EM') || col0Str.includes('NHẬP') || col0Str.includes('THỐNG KÊ')) {
+          continue;
+        }
 
         if (!registeredName && !signboardName && !representative && !fullAddress && !mst) continue;
 
-        const facilityType = facilityTypeRaw.toLowerCase().includes('tổ chức') || facilityTypeRaw.toLowerCase().includes('doanh nghiệp')
+        const typeStr = (facilityTypeRaw + ' ' + registeredName).toLowerCase();
+        const facilityType = typeStr.includes('tổ chức') || typeStr.includes('doanh nghiệp') || typeStr.includes('công ty') || typeStr.includes('cty') || typeStr.includes('chi nhánh')
           ? 'Tổ chức'
           : 'Cá nhân';
 
+        // Lấy ngành nghề từ các cột checkbox/tích dấu của đội
         const activeIndustries: string[] = [];
-        for (let c = 40; c < 80; c++) {
-          const val = row[c];
+        industryColMap.forEach(({ col, name }) => {
+          const val = row[col];
           if (val && (String(val).toLowerCase() === 'x' || String(val) === '1' || val === true || typeof val === 'number')) {
-            const indName = (data[0] && data[0][c]) || industryCols[c - 40];
-            if (indName) activeIndustries.push(String(indName).trim());
+            activeIndustries.push(name);
           }
+        });
+
+        // Bổ sung ngành nghề từ cột text nếu chưa có
+        const bLines = colBusinessLines >= 0 ? String(row[colBusinessLines] || '').trim() : '';
+        if (bLines) {
+          STANDARD_INDUSTRIES.forEach(std => {
+            if (!activeIndustries.some(a => a.toLowerCase().includes(std.name.toLowerCase()))) {
+              const match = std.match.some(m => bLines.toLowerCase().includes(m));
+              if (match) {
+                activeIndustries.push(std.name);
+              }
+            }
+          });
         }
 
         facilities.push({
           id: idCounter++,
-          stt: row[0] || idCounter,
+          stt: row[0] || (countForTeam + 1),
           facilityType,
-          rawType: facilityTypeRaw,
+          rawType: facilityTypeRaw || facilityType,
           signboardName,
           registeredName: registeredName || signboardName || '(Chưa có tên)',
           representative,
-          position: String(row[5] || '').trim(),
-          birthDate: row[6] ? String(row[6]).trim() : '',
-          cccd: row[7] ? String(row[7]).trim() : '',
+          position: colPosition >= 0 ? String(row[colPosition] || '').trim() : '',
+          birthDate: colBirth >= 0 ? String(row[colBirth] || '').trim() : '',
+          cccd: colCccd >= 0 ? String(row[colCccd] || '').trim() : '',
           cccdDate: row[8] ? String(row[8]).trim() : '',
           cccdPlace: row[9] ? String(row[9]).trim() : '',
-          phone: row[10] ? String(row[10]).trim() : '',
-          businessLines: row[11] ? String(row[11]).trim() : '',
+          phone: colPhone >= 0 ? String(row[colPhone] || '').trim() : '',
+          businessLines: bLines,
           mst,
           bLicenseNo: row[14] ? String(row[14]).trim() : '',
           bLicenseBranch: row[15] ? String(row[15]).trim() : '',
@@ -249,111 +298,34 @@ export function parseWorkbookArrayBuffer(
           fullAddress,
           streetNo: row[33] ? String(row[33]).trim() : '',
           hamlet: row[34] ? String(row[34]).trim() : '',
-          ward: row[35] ? String(row[35]).trim() : '',
-          surveyWeek: row[36] ? parseInt(row[36], 10) || null : null,
-          surveyType: row[37] ? String(row[37]).trim() : '',
-          officerArea: row[38] ? String(row[38]).trim() : '',
-          officerInput: row[39] ? String(row[39]).trim() : '',
+          ward: colWard >= 0 ? String(row[colWard] || '').trim() : (row[35] ? String(row[35]).trim() : ''),
+          surveyWeek: colSurveyWeek >= 0 ? (parseInt(row[colSurveyWeek], 10) || null) : null,
+          surveyType: colSurveyType >= 0 ? String(row[colSurveyType] || '').trim() : '',
+          officerArea: colOffArea >= 0 ? String(row[colOffArea] || '').trim() : '',
+          officerInput: colOffInput >= 0 ? String(row[colOffInput] || '').trim() : '',
           industries: activeIndustries,
-          note: row[80] ? String(row[80]).trim() : '',
-          status: row[81] ? String(row[81]).trim() || 'Đang hoạt động' : 'Đang hoạt động',
+          note: colNote >= 0 ? String(row[colNote] || '').trim() : '',
+          status: colStatus >= 0 ? (String(row[colStatus] || '').trim() || 'Đang hoạt động') : 'Đang hoạt động',
           team
         });
+        countForTeam++;
       }
     });
-  } else {
-    const okWs = wb.Sheets['OK'];
-    if (okWs) {
-      const okData: any[][] = XLSX.utils.sheet_to_json(okWs, { header: 1 });
-      for (let r = 2; r < okData.length; r++) {
-        const row = okData[r];
-        if (!row || row.length === 0) continue;
-
-        let team = '';
-        for (let c = row.length - 1; c >= 0; c--) {
-          const val = String(row[c] || '');
-          if (val.match(/^Đội\s*\d+$/i)) {
-            team = val.trim();
-            break;
-          }
-        }
-        if (!team) {
-          if (String(row[83] || '').startsWith('Đội')) team = String(row[83]);
-        }
-
-        const facilityType = String(row[1] || '').trim();
-        const signboardName = String(row[2] || '').trim();
-        const registeredName = String(row[3] || '').trim();
-        const representative = String(row[4] || '').trim();
-        const fullAddress = row[32] ? String(row[32]).trim() : '';
-
-        if (!registeredName && !representative && !fullAddress) continue;
-
-        const activeIndustries: string[] = [];
-        for (let c = 40; c < 80; c++) {
-          const val = row[c];
-          if (val && (String(val).toLowerCase() === 'x' || String(val) === '1' || val === true)) {
-            const indName = okData[0][c];
-            if (indName) activeIndustries.push(String(indName).trim());
-          }
-        }
-
-        facilities.push({
-          id: idCounter++,
-          stt: row[0] || (r - 1),
-          facilityType: facilityType.includes('Tổ chức') ? 'Tổ chức' : 'Cá nhân',
-          rawType: facilityType,
-          signboardName,
-          registeredName: registeredName || signboardName || '(Chưa có tên)',
-          representative,
-          position: String(row[5] || '').trim(),
-          birthDate: row[6] ? String(row[6]).trim() : '',
-          cccd: row[7] ? String(row[7]).trim() : '',
-          cccdDate: row[8] ? String(row[8]).trim() : '',
-          cccdPlace: row[9] ? String(row[9]).trim() : '',
-          phone: row[10] ? String(row[10]).trim() : '',
-          businessLines: row[11] ? String(row[11]).trim() : '',
-          mst: row[13] ? String(row[13]).trim() : '',
-          bLicenseNo: row[14] ? String(row[14]).trim() : '',
-          bLicenseBranch: row[15] ? String(row[15]).trim() : '',
-          bLicenseLoc: row[16] ? String(row[16]).trim() : '',
-          bLicenseDate: row[17] ? String(row[17]).trim() : '',
-          bLicensePlace: row[18] ? String(row[18]).trim() : '',
-          condCertNo: row[19] ? String(row[19]).trim() : '',
-          condCertDate: row[20] ? String(row[20]).trim() : '',
-          condCertPlace: row[21] ? String(row[21]).trim() : '',
-          condCertExp: row[22] ? String(row[22]).trim() : '',
-          pracLicenseNo: row[23] ? String(row[23]).trim() : '',
-          pracLicenseDate: row[24] ? String(row[24]).trim() : '',
-          pracLicensePlace: row[25] ? String(row[25]).trim() : '',
-          pracLicenseExp: row[26] ? String(row[26]).trim() : '',
-          otherLicenseName: row[27] ? String(row[27]).trim() : '',
-          otherLicenseNo: row[28] ? String(row[28]).trim() : '',
-          otherLicenseDate: row[29] ? String(row[29]).trim() : '',
-          otherLicensePlace: row[30] ? String(row[30]).trim() : '',
-          otherLicenseExp: row[31] ? String(row[31]).trim() : '',
-          fullAddress,
-          streetNo: row[33] ? String(row[33]).trim() : '',
-          hamlet: row[34] ? String(row[34]).trim() : '',
-          ward: row[35] ? String(row[35]).trim() : '',
-          surveyWeek: row[36] ? parseInt(row[36], 10) || null : null,
-          surveyType: row[37] ? String(row[37]).trim() : '',
-          officerArea: row[38] ? String(row[38]).trim() : '',
-          officerInput: row[39] ? String(row[39]).trim() : '',
-          industries: activeIndustries,
-          note: row[80] ? String(row[80]).trim() : '',
-          status: row[81] ? String(row[81]).trim() || 'Đang hoạt động' : 'Đang hoạt động',
-          team: team || 'Chưa phân đội'
-        });
-      }
-    }
   }
 
-  return {
-    facilities: facilities.length > 0 ? facilities : (facilitiesAllData as Facility[]),
-    industrySummary: industrySummary.length > 0 ? industrySummary : (industrySummaryData as IndustryRow[]),
+  const finalFacilities = facilities.length > 0 ? facilities : (facilitiesAllData as Facility[]);
+  
+  // 3. TỰ ĐỘNG TỔNG HỢP BẢNG NGÀNH NGHỀ TRỰC TIẾP TỪ CƠ SỞ CỦA TỪNG ĐỘI (KHÔNG DÙNG BẢNG TH)
+  const industrySummary = buildIndustrySummary(finalFacilities);
+
+  const store: AppDataStore = {
+    facilities: finalFacilities,
+    industrySummary,
     weeklySummary: weeklySummary.length > 0 ? weeklySummary : (weeklySummaryData as WeeklyRow[]),
     lastUpdated: new Date().toLocaleString('vi-VN'),
     source
   };
+
+  saveToCache(store);
+  return store;
 }

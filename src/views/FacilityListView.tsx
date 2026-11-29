@@ -9,6 +9,7 @@ import {
 import { exportFacilitiesToExcel } from '../services/excelExporter';
 import { FacilityModal } from '../components/FacilityModal';
 import { SearchableSelect } from '../components/SearchableSelect';
+import { MaskedCccd } from '../utils/cccdMask';
 import {
   Building2,
   User,
@@ -336,7 +337,11 @@ export const FacilityListView: React.FC<FacilityListViewProps> = ({
 
                     <td className="py-3 px-3 font-mono">
                       {f.mst && <p className="font-bold text-slate-900 dark:text-white">{f.mst}</p>}
-                      {f.cccd && <p className="text-[11px] text-slate-500">{f.cccd}</p>}
+                      {f.cccd && (
+                        <p className="text-[11px] text-slate-500">
+                          <MaskedCccd cccd={f.cccd} />
+                        </p>
+                      )}
                       {!f.mst && !f.cccd && <span className="text-slate-300">---</span>}
                     </td>
 

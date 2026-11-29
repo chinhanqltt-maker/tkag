@@ -67,7 +67,7 @@ export const ExportView: React.FC<ExportViewProps> = ({
           <div className="space-y-2">
             <div className="flex items-center gap-2 text-blue-600 dark:text-blue-400">
               <FileSpreadsheet className="h-6 w-6" />
-              <span className="text-xs font-bold uppercase tracking-wider">Sheet Công Thức BC</span>
+              <span className="text-xs font-bold uppercase tracking-wider">Tổng Hợp Từng Đội</span>
             </div>
             <h3 className="text-base font-bold text-slate-900 dark:text-white">
               Báo Cáo Tổng Hợp Theo Ngành Nghề

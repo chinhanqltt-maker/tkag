@@ -1,5 +1,6 @@
 import React from 'react';
 import { Facility } from '../types';
+import { MaskedCccd } from '../utils/cccdMask';
 import { X, Building2, User, Phone, MapPin, FileText, CheckCircle2, ShieldCheck, Tag, Calendar, UserCheck } from 'lucide-react';
 
 interface FacilityModalProps {
@@ -77,11 +78,11 @@ export const FacilityModal: React.FC<FacilityModalProps> = ({ facility, onClose 
               </div>
               <div>
                 <p className="text-xs text-slate-500">Số CCCD / CMND</p>
-                <p className="text-sm font-mono font-medium text-slate-900 dark:text-white">
-                  {facility.cccd || '---'}
-                </p>
+                <div className="text-sm font-medium text-slate-900 dark:text-white mt-0.5">
+                  <MaskedCccd cccd={facility.cccd} badge={true} />
+                </div>
                 {facility.cccdDate && (
-                  <p className="text-xs text-slate-400">Cấp ngày: {facility.cccdDate} tại {facility.cccdPlace || ''}</p>
+                  <p className="text-xs text-slate-400 mt-0.5">Cấp ngày: {facility.cccdDate} tại {facility.cccdPlace || ''}</p>
                 )}
               </div>
               <div>

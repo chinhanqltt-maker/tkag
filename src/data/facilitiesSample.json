@@ -38,7 +38,7 @@
     "hamlet": "ấp Tà Tây",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 33,
-    "surveyType": "Lại",
+    "surveyType": "33",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -87,7 +87,7 @@
     "hamlet": "ấp Tà Tây",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 33,
-    "surveyType": "Lại",
+    "surveyType": "33",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -136,11 +136,12 @@
     "hamlet": "",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Mỹ phẫm"
+      "Mỹ phẫm",
+      "Mỹ phẩm"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -185,7 +186,7 @@
     "hamlet": "đường Nguyễn Trung Trực",
     "ward": "phường Rạch Giá",
     "surveyWeek": 1,
-    "surveyType": "Mới",
+    "surveyType": "1",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -234,7 +235,7 @@
     "hamlet": "ấp Phước Hảo",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 1,
-    "surveyType": "Mới",
+    "surveyType": "1",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -285,7 +286,7 @@
     "hamlet": "ấp Tà Tây",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -334,7 +335,7 @@
     "hamlet": "ấp Sóc Cung",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -383,7 +384,7 @@
     "hamlet": "đường 30/4, ấp Tà Tây",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -432,7 +433,7 @@
     "hamlet": "ấp Tà Tây",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -481,11 +482,13 @@
     "hamlet": "ấp Trung Thành",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Vật tư nông nghiệp"
+      "Vật tư nông nghiệp",
+      "Phân bón",
+      "Thuốc BVTV"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -530,7 +533,7 @@
     "hamlet": "",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -579,10 +582,12 @@
     "hamlet": "",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
-    "industries": [],
+    "industries": [
+      "Điện máy"
+    ],
     "note": "",
     "status": "Đang hoạt động",
     "team": "Đội 2"
@@ -626,7 +631,7 @@
     "hamlet": "ấp Phú Hòa",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -675,7 +680,7 @@
     "hamlet": "đường 30/4, ấp Sóc Cung",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -724,7 +729,7 @@
     "hamlet": "đường 30/4, ấp Sóc Cung",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -773,7 +778,7 @@
     "hamlet": "đường Văn Tiến Dũng",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -822,11 +827,12 @@
     "hamlet": "đường 30/4, ấp Sóc Cung",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Vật tư nông nghiệp"
+      "Vật tư nông nghiệp",
+      "Phân bón"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -871,7 +877,7 @@
     "hamlet": "ấp Tà Tây",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -920,7 +926,7 @@
     "hamlet": "",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -969,7 +975,7 @@
     "hamlet": "khu phố Chòm Sao",
     "ward": "xã Hòn Đất",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -977,7 +983,8 @@
       "Thuốc thú y gia súc",
       "Thức ăn gia súc, gia cầm",
       "Thuốc thú y thủy sản",
-      "Dịch vụ lưu trú (Khách sạn)"
+      "Dịch vụ lưu trú (Khách sạn)",
+      "Dịch vụ lưu trú (Nhà trọ)"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -1022,7 +1029,7 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -1031,7 +1038,8 @@
       "Bia, nướt giải khát",
       "Thuốc lá",
       "Sữa",
-      "Bột, tinh bột"
+      "Bột, tinh bột",
+      "Bia, nước giải khát."
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -1076,7 +1084,7 @@
     "hamlet": "khu phố Chòm Sao",
     "ward": "xã Hòn Đất",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -1084,7 +1092,8 @@
       "Rượu",
       "Thuốc lá",
       "Sữa",
-      "Bột, tinh bột"
+      "Bột, tinh bột",
+      "Bia, nước giải khát."
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -1129,7 +1138,7 @@
     "hamlet": "khu phố Chòm Sao",
     "ward": "xã Hòn Đất",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -1137,7 +1146,8 @@
       "Rượu",
       "Thuốc lá",
       "Sữa",
-      "Bột, tinh bột"
+      "Bột, tinh bột",
+      "Bia, nước giải khát."
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -1182,7 +1192,7 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -1190,7 +1200,8 @@
       "Rượu",
       "Thuốc lá",
       "Sữa",
-      "Bột, tinh bột"
+      "Bột, tinh bột",
+      "Bia, nước giải khát."
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -1235,7 +1246,7 @@
     "hamlet": "khu phố Chòm Sao",
     "ward": "xã Hòn Đất",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -1243,7 +1254,8 @@
       "Rượu",
       "Thuốc lá",
       "Sữa",
-      "Bột, tinh bột"
+      "Bột, tinh bột",
+      "Bia, nước giải khát."
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -1288,7 +1300,7 @@
     "hamlet": "khu phố Đường Hòn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -1340,7 +1352,7 @@
     "hamlet": "khu phố Đầu Doi",
     "ward": "xã Hòn Đất",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -1390,7 +1402,7 @@
     "hamlet": "khu phố Chòm Sao",
     "ward": "xã Hòn Đất",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -1437,11 +1449,12 @@
     "hamlet": "khu phố Đường Hòn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Sản xuất bánh phở, bún"
+      "Sản xuất bánh phở, bún",
+      "Tân dược"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -1486,11 +1499,12 @@
     "hamlet": "khu phố Chòm Sao",
     "ward": "xã Hòn Đất",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Sản xuất bánh phở, bún"
+      "Sản xuất bánh phở, bún",
+      "Tân dược"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -1535,7 +1549,7 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -1582,11 +1596,12 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Mắt kính"
+      "Mắt kính",
+      "Quần áo"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -1631,11 +1646,12 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Mắt kính"
+      "Mắt kính",
+      "Quần áo"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -1680,11 +1696,12 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Mắt kính"
+      "Mắt kính",
+      "Quần áo"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -1729,11 +1746,12 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Mắt kính"
+      "Mắt kính",
+      "Quần áo"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -1778,11 +1796,12 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 1,
-    "surveyType": "Lại",
+    "surveyType": "1",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Mắt kính"
+      "Mắt kính",
+      "Quần áo"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -1827,11 +1846,12 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "thị trấn Hòn Đất",
     "surveyWeek": 2,
-    "surveyType": "Lại",
+    "surveyType": "2",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Mắt kính"
+      "Mắt kính",
+      "Quần áo"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -1876,11 +1896,12 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "thị trấn Hòn Đất",
     "surveyWeek": 2,
-    "surveyType": "Lại",
+    "surveyType": "2",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Tân dược"
+      "Tân dược",
+      "Đông y"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -1925,7 +1946,7 @@
     "hamlet": "khu phố Đường Hòn",
     "ward": "thị trấn Hòn Đất",
     "surveyWeek": 2,
-    "surveyType": "Lại",
+    "surveyType": "2",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -1972,7 +1993,7 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "thị trấn Hòn Đất",
     "surveyWeek": 2,
-    "surveyType": "Lại",
+    "surveyType": "2",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -2019,11 +2040,12 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "thị trấn Hòn Đất",
     "surveyWeek": 2,
-    "surveyType": "Lại",
+    "surveyType": "2",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Thuốc lá"
+      "Thuốc lá",
+      "Sữa"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -2068,11 +2090,12 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "thị trấn Hòn Đất",
     "surveyWeek": 2,
-    "surveyType": "Lại",
+    "surveyType": "2",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Thức ăn thủy sản"
+      "Thức ăn thủy sản",
+      "Mỹ phẩm"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -2117,11 +2140,12 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "thị trấn Hòn Đất",
     "surveyWeek": 2,
-    "surveyType": "Lại",
+    "surveyType": "2",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Mắt kính"
+      "Mắt kính",
+      "Quần áo"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -2166,12 +2190,15 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "thị trấn Hòn Đất",
     "surveyWeek": 2,
-    "surveyType": "Lại",
+    "surveyType": "2",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Mỹ phẫm",
-      "Quần áo"
+      "Quần áo",
+      "Sữa",
+      "Đồng hồ",
+      "Điện thoại"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -2216,10 +2243,12 @@
     "hamlet": "khu phố Đường Hòn",
     "ward": "thị trấn Hòn Đất",
     "surveyWeek": 2,
-    "surveyType": "Lại",
+    "surveyType": "2",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
-    "industries": [],
+    "industries": [
+      "Điện thoại"
+    ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
     "team": "Đội 2"
@@ -2263,7 +2292,7 @@
     "hamlet": "khu phố Đường Hòn",
     "ward": "thị trấn Hòn Đất",
     "surveyWeek": 2,
-    "surveyType": "Lại",
+    "surveyType": "2",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -2310,11 +2339,12 @@
     "hamlet": "Số 631",
     "ward": "Đường 30/4",
     "surveyWeek": 2,
-    "surveyType": "Lại",
+    "surveyType": "2",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "LPG"
+      "LPG",
+      "Xăng dầu"
     ],
     "note": "X",
     "status": "dịch vụ chuyển phát nhanh",
@@ -2359,7 +2389,7 @@
     "hamlet": "Số 1567",
     "ward": "Khu phố 3",
     "surveyWeek": 2,
-    "surveyType": "Lại",
+    "surveyType": "2",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -2408,7 +2438,7 @@
     "hamlet": "Số 641C",
     "ward": "Đường 30/4",
     "surveyWeek": 2,
-    "surveyType": "Lại",
+    "surveyType": "2",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -2455,7 +2485,7 @@
     "hamlet": "Số 1410",
     "ward": "Đường 30/4",
     "surveyWeek": 2,
-    "surveyType": "Lại",
+    "surveyType": "2",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -2504,7 +2534,7 @@
     "hamlet": "Số 671",
     "ward": "Đường 30/4",
     "surveyWeek": 2,
-    "surveyType": "Lại",
+    "surveyType": "2",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -2553,7 +2583,7 @@
     "hamlet": "Số 1178",
     "ward": "Đường 30/4",
     "surveyWeek": 2,
-    "surveyType": "Lại",
+    "surveyType": "2",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -2602,7 +2632,7 @@
     "hamlet": "Số 1467",
     "ward": "Đường 30/4",
     "surveyWeek": 2,
-    "surveyType": "Lại",
+    "surveyType": "2",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -2651,7 +2681,7 @@
     "hamlet": "Số 56A",
     "ward": "Liên xã",
     "surveyWeek": 2,
-    "surveyType": "Lại",
+    "surveyType": "2",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -2701,7 +2731,7 @@
     "hamlet": "Số 1452",
     "ward": "Đường 30/4",
     "surveyWeek": 2,
-    "surveyType": "Lại",
+    "surveyType": "2",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -2750,7 +2780,7 @@
     "hamlet": "Số 46",
     "ward": "KP 1",
     "surveyWeek": 2,
-    "surveyType": "Lại",
+    "surveyType": "2",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -2797,10 +2827,12 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "thị trấn Hòn Đất",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
-    "industries": [],
+    "industries": [
+      "Xe máy"
+    ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
     "team": "Đội 2"
@@ -2844,12 +2876,13 @@
     "hamlet": "khu phố Đường Hòn",
     "ward": "thị trấn Hòn Đất",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Điện thoại",
-      "Điện gia dụng"
+      "Điện gia dụng",
+      "Vật liệu xây dựng"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -2894,7 +2927,7 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "thị trấn Hòn Đất",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -2941,11 +2974,12 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "thị trấn Hòn Đất",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Dịch vụ ăn uống"
+      "Dịch vụ ăn uống",
+      "Vật tư đồ sắt"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -2990,7 +3024,7 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "thị trấn Hòn Đất",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -3037,7 +3071,7 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "thị trấn Hòn Đất",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -3084,7 +3118,7 @@
     "hamlet": "khu phố Đường Hòn",
     "ward": "thị trấn Hòn Đất",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -3134,7 +3168,7 @@
     "hamlet": "ấp Bình Thuận",
     "ward": "xã Bình Sơn",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -3183,11 +3217,12 @@
     "hamlet": "ấp Bình Thuận",
     "ward": "xã Bình Sơn",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Sản xuất bánh phở, bún"
+      "Sản xuất bánh phở, bún",
+      "Tân dược"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -3232,11 +3267,12 @@
     "hamlet": "ấp Bình Thuận",
     "ward": "xã Bình Sơn",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Sản xuất bánh phở, bún"
+      "Sản xuất bánh phở, bún",
+      "Tân dược"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -3281,7 +3317,7 @@
     "hamlet": "ấp Thuận Hòa",
     "ward": "xã Bình Sơn",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -3328,11 +3364,12 @@
     "hamlet": "ấp Thuận Hòa",
     "ward": "xã Bình Sơn",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Phụ tùng Honda"
+      "Phụ tùng Honda",
+      "Xe máy"
     ],
     "note": "Đang hoạt động",
     "status": "X",
@@ -3377,11 +3414,12 @@
     "hamlet": "ấp Thuận Hòa",
     "ward": "xã Bình Sơn",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "LPG"
+      "LPG",
+      "Xăng dầu"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -3426,7 +3464,7 @@
     "hamlet": "ấp Thuận Hòa",
     "ward": "xã Bình Sơn",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -3477,11 +3515,12 @@
     "hamlet": "ấp Thuận Hòa",
     "ward": "xã Bình Sơn",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "LPG"
+      "LPG",
+      "Xăng dầu"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -3526,11 +3565,12 @@
     "hamlet": "ấp Thuận Hòa",
     "ward": "xã Bình Sơn",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Xe oto"
+      "Xe oto",
+      "Vàng, bạc"
     ],
     "note": "Đang hoạt động",
     "status": "X",
@@ -3575,11 +3615,12 @@
     "hamlet": "ấp Thuận Hòa",
     "ward": "xã Bình Sơn",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Xe oto"
+      "Xe oto",
+      "Vàng, bạc"
     ],
     "note": "Đang hoạt động",
     "status": "X",
@@ -3624,11 +3665,12 @@
     "hamlet": "ấp Thuận Hòa",
     "ward": "xã Bình Sơn",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Xe oto"
+      "Xe oto",
+      "Vàng, bạc"
     ],
     "note": "Đang hoạt động",
     "status": "X",
@@ -3673,11 +3715,12 @@
     "hamlet": "ấp Thuận Hòa",
     "ward": "xã Bình Sơn",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Xe oto"
+      "Xe oto",
+      "Vàng, bạc"
     ],
     "note": "Đang hoạt động",
     "status": "X",
@@ -3722,7 +3765,7 @@
     "hamlet": "1A",
     "ward": "ấp Hưng Giang",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -3769,11 +3812,12 @@
     "hamlet": "Số 295A, tổ 4",
     "ward": "ấp Hưng Giang",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Thực phẩm công thương quản lý"
+      "Thực phẩm công thương quản lý",
+      "Bia, nước giải khát."
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -3818,7 +3862,7 @@
     "hamlet": "Chợ cầu số 2, tổ 1",
     "ward": "ấp Hưng Giang",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -3867,7 +3911,7 @@
     "hamlet": "Tổ 2",
     "ward": "ấp Hưng Giang",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -3916,10 +3960,12 @@
     "hamlet": "Số 28 tổ 3",
     "ward": "ấp Hưng Giang",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
-    "industries": [],
+    "industries": [
+      "Mỹ phẩm"
+    ],
     "note": "X",
     "status": "đồ nhựa, đồ gốm, mỹ phẩm",
     "team": "Đội 2"
@@ -3963,11 +4009,12 @@
     "hamlet": "Số 30 tổ 4",
     "ward": "ấp Hưng Giang",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "LPG"
+      "LPG",
+      "Xăng dầu"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -4012,11 +4059,12 @@
     "hamlet": "Số 32",
     "ward": "ấp Tân Điền",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Bia, nướt giải khát"
+      "Bia, nướt giải khát",
+      "Bia, nước giải khát."
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -4061,11 +4109,13 @@
     "hamlet": "Số 42, tổ 4",
     "ward": "ấp Hưng Giang",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Vật tư nông nghiệp"
+      "Vật tư nông nghiệp",
+      "LPG",
+      "Phân bón"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -4110,7 +4160,7 @@
     "hamlet": "Số 42, tổ 4",
     "ward": "ấp Hưng Giang",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -4157,7 +4207,7 @@
     "hamlet": "Số 46, tổ 5",
     "ward": "ấp Hưng Giang",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -4206,11 +4256,13 @@
     "hamlet": "Số 56 quốc lộ 80",
     "ward": "ấp Hưng Giang",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Thực phẩm công thương quản lý"
+      "Thực phẩm công thương quản lý",
+      "Bia, nước giải khát.",
+      "Thuốc lá"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -4255,7 +4307,7 @@
     "hamlet": "Số 56A",
     "ward": "ấp Hưng Giang",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -4304,7 +4356,7 @@
     "hamlet": "Số 56",
     "ward": "ấp Hưng Giang",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -4353,7 +4405,7 @@
     "hamlet": "Tổ 6",
     "ward": "ấp Hưng Giang",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -4402,7 +4454,7 @@
     "hamlet": "Số 206, tổ 9",
     "ward": "ấp Hưng Giang",
     "surveyWeek": 7,
-    "surveyType": "Lại",
+    "surveyType": "7",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -4451,11 +4503,12 @@
     "hamlet": "khu phố Chòm Sao",
     "ward": "thị trấn Hòn Đất",
     "surveyWeek": 8,
-    "surveyType": "Lại",
+    "surveyType": "8",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "LPG"
+      "LPG",
+      "Xăng dầu"
     ],
     "note": "CHƯA RÀ SOÁT TRÊN INS",
     "status": "Đang hoạt động",
@@ -4500,7 +4553,7 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "thị trấn Hòn Đất",
     "surveyWeek": 8,
-    "surveyType": "Lại",
+    "surveyType": "8",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -4509,7 +4562,8 @@
       "Bia, nướt giải khát",
       "Thuốc lá",
       "Sữa",
-      "Bột, tinh bột"
+      "Bột, tinh bột",
+      "Bia, nước giải khát."
     ],
     "note": "CHƯA RÀ SOÁT TRÊN INS",
     "status": "Đang hoạt động",
@@ -4554,7 +4608,7 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "thị trấn Hòn Đất",
     "surveyWeek": 8,
-    "surveyType": "Lại",
+    "surveyType": "8",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -4563,7 +4617,8 @@
       "Bia, nướt giải khát",
       "Thuốc lá",
       "Sữa",
-      "Bột, tinh bột"
+      "Bột, tinh bột",
+      "Bia, nước giải khát."
     ],
     "note": "CHƯA RÀ SOÁT TRÊN INS",
     "status": "Đang hoạt động",
@@ -4608,11 +4663,12 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "thị trấn Hòn Đất",
     "surveyWeek": 8,
-    "surveyType": "Lại",
+    "surveyType": "8",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Mắt kính"
+      "Mắt kính",
+      "Quần áo"
     ],
     "note": "CHƯA RÀ SOÁT TRÊN INS",
     "status": "Đang hoạt động",
@@ -4657,11 +4713,12 @@
     "hamlet": "khu phố Đường Hòn",
     "ward": "thị trấn Hòn Đất",
     "surveyWeek": 8,
-    "surveyType": "Lại",
+    "surveyType": "8",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Phụ tùng oto"
+      "Phụ tùng oto",
+      "Phụ tùng xe máy"
     ],
     "note": "CHƯA RÀ SOÁT TRÊN INS",
     "status": "Đang hoạt động",
@@ -4706,7 +4763,7 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "thị trấn Hòn Đất",
     "surveyWeek": 8,
-    "surveyType": "Lại",
+    "surveyType": "8",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -4755,7 +4812,7 @@
     "hamlet": "khu phố Đường Hòn",
     "ward": "thị trấn Hòn Đất",
     "surveyWeek": 8,
-    "surveyType": "Lại",
+    "surveyType": "8",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -4802,11 +4859,12 @@
     "hamlet": "ấp Thuận Hòa",
     "ward": "xã Bình Sơn",
     "surveyWeek": 8,
-    "surveyType": "Lại",
+    "surveyType": "8",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Dịch vụ lưu trú (Nhà trọ)"
+      "Dịch vụ lưu trú (Nhà trọ)",
+      "Dịch vụ ăn uống"
     ],
     "note": "TKM, chưa nhập INS",
     "status": "Đang hoạt động",
@@ -4851,7 +4909,7 @@
     "hamlet": "ấp Thuận Hòa",
     "ward": "xã Bình Sơn",
     "surveyWeek": 8,
-    "surveyType": "Lại",
+    "surveyType": "8",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -4902,12 +4960,14 @@
     "hamlet": "ấp Thuận Hòa",
     "ward": "xã Bình Sơn",
     "surveyWeek": 8,
-    "surveyType": "Lại",
+    "surveyType": "8",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "LPG",
-      "Dịch vụ lưu trú (Khách sạn)"
+      "Dịch vụ lưu trú (Khách sạn)",
+      "Xăng dầu",
+      "Dịch vụ lưu trú (Nhà trọ)"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -4952,7 +5012,7 @@
     "hamlet": "ấp Thuận Hòa",
     "ward": "xã Bình Sơn",
     "surveyWeek": 8,
-    "surveyType": "Lại",
+    "surveyType": "8",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -4999,11 +5059,12 @@
     "hamlet": "ấp Thuận Tiến",
     "ward": "xã Bình Sơn",
     "surveyWeek": 8,
-    "surveyType": "Lại",
+    "surveyType": "8",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Điện thoại"
+      "Điện thoại",
+      "Điện gia dụng"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -5048,7 +5109,7 @@
     "hamlet": "Số 492, tổ 9",
     "ward": "ấp Tân Điền",
     "surveyWeek": 8,
-    "surveyType": "Lại",
+    "surveyType": "8",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -5097,7 +5158,7 @@
     "hamlet": "Số 538, tổ 8",
     "ward": "ấp Tân Điền",
     "surveyWeek": 8,
-    "surveyType": "Lại",
+    "surveyType": "8",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -5144,11 +5205,13 @@
     "hamlet": "Tổ 7",
     "ward": "ấp Tân Điền",
     "surveyWeek": 8,
-    "surveyType": "Lại",
+    "surveyType": "8",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Vật tư nông nghiệp"
+      "Vật tư nông nghiệp",
+      "Phân bón",
+      "Thuốc BVTV"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -5193,7 +5256,7 @@
     "hamlet": "Số 20, tổ 3",
     "ward": "ấp Hưng Giang",
     "surveyWeek": 8,
-    "surveyType": "Lại",
+    "surveyType": "8",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -5242,11 +5305,13 @@
     "hamlet": "Số 2A, tổ 1",
     "ward": "ấp Hưng Giang",
     "surveyWeek": 8,
-    "surveyType": "Lại",
+    "surveyType": "8",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Tân dược"
+      "Tân dược",
+      "Sữa",
+      "Mỹ phẩm"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -5291,7 +5356,7 @@
     "hamlet": "Tổ 17",
     "ward": "ấp Hưng Giang",
     "surveyWeek": 8,
-    "surveyType": "Lại",
+    "surveyType": "8",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -5340,7 +5405,7 @@
     "hamlet": "Số 140, tổ 6",
     "ward": "ấp Hưng Giang",
     "surveyWeek": 8,
-    "surveyType": "Lại",
+    "surveyType": "8",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -5389,7 +5454,7 @@
     "hamlet": "Số 33, tổ 4",
     "ward": "ấp Hưng Giang",
     "surveyWeek": 8,
-    "surveyType": "Lại",
+    "surveyType": "8",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -5438,11 +5503,12 @@
     "hamlet": "Mỹ Phú",
     "ward": "Mỹ Thuận",
     "surveyWeek": 12,
-    "surveyType": "Lại",
+    "surveyType": "12",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Vật tư nông nghiệp"
+      "Vật tư nông nghiệp",
+      "Phân bón"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -5487,11 +5553,12 @@
     "hamlet": "Phước Tân",
     "ward": "Mỹ Thuận",
     "surveyWeek": 12,
-    "surveyType": "Lại",
+    "surveyType": "12",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Vật tư nông nghiệp"
+      "Vật tư nông nghiệp",
+      "Phân bón"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -5536,11 +5603,12 @@
     "hamlet": "Phước Hảo",
     "ward": "Mỹ Thuận",
     "surveyWeek": 12,
-    "surveyType": "Lại",
+    "surveyType": "12",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Vật tư nông nghiệp"
+      "Vật tư nông nghiệp",
+      "Phân bón"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -5585,10 +5653,12 @@
     "hamlet": "Mỹ Phú",
     "ward": "Mỹ Thuận",
     "surveyWeek": 12,
-    "surveyType": "Lại",
+    "surveyType": "12",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
-    "industries": [],
+    "industries": [
+      "Phân bón"
+    ],
     "note": "",
     "status": "Đang hoạt động",
     "team": "Đội 2"
@@ -5632,11 +5702,12 @@
     "hamlet": "Vương Hồng Sển",
     "ward": "phường Rạch Giá",
     "surveyWeek": 12,
-    "surveyType": "Lại",
+    "surveyType": "12",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Thực phẩm công thương quản lý"
+      "Thực phẩm công thương quản lý",
+      "Bia, nước giải khát."
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -5681,7 +5752,7 @@
     "hamlet": "Lê Lợi",
     "ward": "phường Rạch Giá",
     "surveyWeek": 12,
-    "surveyType": "Lại",
+    "surveyType": "12",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -5730,7 +5801,7 @@
     "hamlet": "Cao Bá Quát",
     "ward": "phường Rạch Giá",
     "surveyWeek": 12,
-    "surveyType": "Lại",
+    "surveyType": "12",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -5779,7 +5850,7 @@
     "hamlet": "Chi Lăng",
     "ward": "phường Rạch Giá",
     "surveyWeek": 12,
-    "surveyType": "Lại",
+    "surveyType": "12",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -5828,7 +5899,7 @@
     "hamlet": "Nguyễn Trung Trực",
     "ward": "phường Rạch Giá",
     "surveyWeek": 12,
-    "surveyType": "Lại",
+    "surveyType": "12",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -5877,7 +5948,7 @@
     "hamlet": "Đống Đa",
     "ward": "phường Rạch Giá",
     "surveyWeek": 12,
-    "surveyType": "Lại",
+    "surveyType": "12",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -5926,11 +5997,12 @@
     "hamlet": "đường số 11, khu Tây Bắc",
     "ward": "phường Rạch Giá",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Thực phẩm công thương quản lý"
+      "Thực phẩm công thương quản lý",
+      "Bia, nước giải khát."
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -5975,11 +6047,12 @@
     "hamlet": "Nguyễn Chí Thanh",
     "ward": "phường Rạch Giá",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Thực phẩm công thương quản lý"
+      "Thực phẩm công thương quản lý",
+      "Sữa"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -6024,11 +6097,12 @@
     "hamlet": "Ngô Gia Tự",
     "ward": "phường Rạch Giá",
     "surveyWeek": 13,
-    "surveyType": "Mới",
+    "surveyType": "13",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Mỹ phẫm"
+      "Mỹ phẫm",
+      "Mỹ phẩm"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -6073,10 +6147,12 @@
     "hamlet": "Mai Thị Hồng Hạnh",
     "ward": "phường Rạch Giá",
     "surveyWeek": 13,
-    "surveyType": "Mới",
+    "surveyType": "13",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
-    "industries": [],
+    "industries": [
+      "Điện gia dụng"
+    ],
     "note": "",
     "status": "Đang hoạt động",
     "team": "Đội 2"
@@ -6120,10 +6196,12 @@
     "hamlet": "Mai Thị Hồng Hạnh",
     "ward": "phường Rạch Giá",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
-    "industries": [],
+    "industries": [
+      "Mắt kính"
+    ],
     "note": "",
     "status": "Đang hoạt động",
     "team": "Đội 2"
@@ -6167,10 +6245,12 @@
     "hamlet": "Mai Thị Hồng Hạnh",
     "ward": "phường Rạch Giá",
     "surveyWeek": 13,
-    "surveyType": "Mới",
+    "surveyType": "13",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
-    "industries": [],
+    "industries": [
+      "Xe máy"
+    ],
     "note": "",
     "status": "Đang hoạt động",
     "team": "Đội 2"
@@ -6214,13 +6294,14 @@
     "hamlet": "khu phố Đầu Doi",
     "ward": "xã Hòn Đất",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "LPG",
       "Xăng dầu",
-      "Phân bón"
+      "Phân bón",
+      "Thuốc BVTV"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -6265,11 +6346,12 @@
     "hamlet": "khu phố Đường Hòn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Xe oto"
+      "Xe oto",
+      "Vàng, bạc"
     ],
     "note": "Đang hoạt động",
     "status": "X",
@@ -6314,11 +6396,12 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Xe oto"
+      "Xe oto",
+      "Vàng, bạc"
     ],
     "note": "Đang hoạt động",
     "status": "X",
@@ -6363,12 +6446,13 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Vật tư nông nghiệp",
-      "Thuốc lá"
+      "Thuốc lá",
+      "Sữa"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -6413,11 +6497,12 @@
     "hamlet": "khu phố Chòm Sao",
     "ward": "xã Hòn Đất",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Điện gia dụng"
+      "Điện gia dụng",
+      "Vật liệu xây dựng"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -6462,7 +6547,7 @@
     "hamlet": "khu phố Đầu Doi",
     "ward": "xã Hòn Đất",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -6513,7 +6598,7 @@
     "hamlet": "khu phố Đầu Doi",
     "ward": "xã Hòn Đất",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -6560,7 +6645,7 @@
     "hamlet": "khu phố Chòm Sao",
     "ward": "xã Hòn Đất",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -6607,11 +6692,12 @@
     "hamlet": "khu phố Đầu Doi",
     "ward": "xã Hòn Đất",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Điện thoại"
+      "Điện thoại",
+      "Điện gia dụng"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -6656,7 +6742,7 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -6703,11 +6789,12 @@
     "hamlet": "khu phố Đường Hòn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Điện thoại"
+      "Điện thoại",
+      "Điện gia dụng"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -6752,7 +6839,7 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -6801,11 +6888,12 @@
     "hamlet": "ấp Bình Thuận",
     "ward": "xã Bình Sơn",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Sản xuất bánh phở, bún"
+      "Sản xuất bánh phở, bún",
+      "Tân dược"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -6850,11 +6938,12 @@
     "hamlet": "ấp Bình Thuận",
     "ward": "xã Bình Sơn",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Sản xuất bánh phở, bún"
+      "Sản xuất bánh phở, bún",
+      "Tân dược"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -6899,11 +6988,12 @@
     "hamlet": "ấp Bình Thuận",
     "ward": "xã Bình Sơn",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Điện gia dụng"
+      "Điện gia dụng",
+      "Vật liệu xây dựng"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -6948,11 +7038,12 @@
     "hamlet": "ấp Thuận Tiến",
     "ward": "xã Bình Sơn",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Dịch vụ lưu trú (Khách sạn)"
+      "Dịch vụ lưu trú (Khách sạn)",
+      "Dịch vụ lưu trú (Nhà trọ)"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -6997,11 +7088,12 @@
     "hamlet": "ấp Thuận Tiến",
     "ward": "xã Bình Sơn",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Dịch vụ lưu trú (Khách sạn)"
+      "Dịch vụ lưu trú (Khách sạn)",
+      "Dịch vụ lưu trú (Nhà trọ)"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -7046,7 +7138,7 @@
     "hamlet": "ấp Thuận Tiến",
     "ward": "xã Bình Sơn",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -7098,12 +7190,13 @@
     "hamlet": "ấp Thuận Hòa",
     "ward": "xã Bình Sơn",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Xăng dầu",
-      "Phân bón"
+      "Phân bón",
+      "Thuốc BVTV"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -7148,7 +7241,7 @@
     "hamlet": "ấp Bình Thuận",
     "ward": "xã Bình Sơn",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -7199,7 +7292,7 @@
     "hamlet": "ấp Hưng Giang",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -7248,7 +7341,7 @@
     "hamlet": "ấp Hưng Giang,",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -7295,7 +7388,7 @@
     "hamlet": "Khu phố Tân Điền",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -7344,7 +7437,7 @@
     "hamlet": "ấp Tân Hưng",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -7393,7 +7486,7 @@
     "hamlet": "ấp Tân Hưng",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -7442,7 +7535,7 @@
     "hamlet": "ấp Phước Tân,",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -7491,7 +7584,7 @@
     "hamlet": "ấp Tân Hưng",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -7540,7 +7633,7 @@
     "hamlet": "Đường 30/4",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -7589,7 +7682,7 @@
     "hamlet": "Đường 30/4",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -7638,10 +7731,13 @@
     "hamlet": "",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "",
     "officerInput": "Lê Minh Thành",
-    "industries": [],
+    "industries": [
+      "Sữa",
+      "Điện thoại"
+    ],
     "note": "",
     "status": "Đang hoạt động",
     "team": "Đội 2"
@@ -7685,12 +7781,13 @@
     "hamlet": "ấp Tà Tây",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Thuốc BVTV",
-      "Mắt kính"
+      "Mắt kính",
+      "Phân bón"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -7735,7 +7832,7 @@
     "hamlet": "ấp Tà Tây",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -7784,7 +7881,7 @@
     "hamlet": "30/4 ấp Tà Tây",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -7831,11 +7928,12 @@
     "hamlet": "Ấp Tà Tây",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Vật tư nông nghiệp"
+      "Vật tư nông nghiệp",
+      "Phân bón"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -7880,7 +7978,7 @@
     "hamlet": "Ấp Tà Tây",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 13,
-    "surveyType": "Lại",
+    "surveyType": "13",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -7929,13 +8027,15 @@
     "hamlet": "ấp Kinh 9",
     "ward": "xã Bình Giang",
     "surveyWeek": 15,
-    "surveyType": "Lại",
+    "surveyType": "15",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Quần áo",
       "Điện thoại",
-      "Vật tư đồ sắt"
+      "Vật tư đồ sắt",
+      "Điện gia dụng",
+      "Điện máy"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -7980,11 +8080,14 @@
     "hamlet": "ấp Ranh Hạt",
     "ward": "xã Bình Giang",
     "surveyWeek": 15,
-    "surveyType": "Lại",
+    "surveyType": "15",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Dịch vụ lưu trú (Nhà trọ)"
+      "Dịch vụ lưu trú (Nhà trọ)",
+      "Rượu",
+      "Bia, nước giải khát.",
+      "Dịch vụ ăn uống"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -8029,7 +8132,7 @@
     "hamlet": "ấp Bình Hòa",
     "ward": "xã Bình Giang",
     "surveyWeek": 15,
-    "surveyType": "Lại",
+    "surveyType": "15",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -8076,7 +8179,7 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 15,
-    "surveyType": "Lại",
+    "surveyType": "15",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -8123,7 +8226,7 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 15,
-    "surveyType": "Lại",
+    "surveyType": "15",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -8170,12 +8273,13 @@
     "hamlet": "ấp Ranh Hạt",
     "ward": "xã Bình Giang",
     "surveyWeek": 15,
-    "surveyType": "Lại",
+    "surveyType": "15",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Xăng dầu",
-      "Phân bón"
+      "Phân bón",
+      "Thuốc BVTV"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -8220,7 +8324,7 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 15,
-    "surveyType": "Lại",
+    "surveyType": "15",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -8267,7 +8371,7 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 15,
-    "surveyType": "Lại",
+    "surveyType": "15",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -8314,11 +8418,12 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 15,
-    "surveyType": "Lại",
+    "surveyType": "15",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Sản xuất bánh phở, bún"
+      "Sản xuất bánh phở, bún",
+      "Tân dược"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -8363,14 +8468,15 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 15,
-    "surveyType": "Lại",
+    "surveyType": "15",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Vật tư nông nghiệp",
       "Thuốc lá",
       "Sữa",
-      "Bột, tinh bột"
+      "Bột, tinh bột",
+      "Dầu thực vật"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -8415,7 +8521,7 @@
     "hamlet": "Ấp Tà Tây",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 15,
-    "surveyType": "Lại",
+    "surveyType": "15",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -8464,11 +8570,12 @@
     "hamlet": "Ấp Tà Tây",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 15,
-    "surveyType": "Lại",
+    "surveyType": "15",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Thực phẩm công thương quản lý"
+      "Thực phẩm công thương quản lý",
+      "Sữa"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -8477,7 +8584,7 @@
   {
     "id": 174,
     "stt": 174,
-    "facilityType": "Cá nhân",
+    "facilityType": "Tổ chức",
     "rawType": "Cá nhân",
     "signboardName": "",
     "registeredName": "Địa điểm KD Cty CPQT cung ứng HaVa- Cửa hàng Phát Lộc",
@@ -8513,7 +8620,7 @@
     "hamlet": "Ấp Tà Tây",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 15,
-    "surveyType": "Lại",
+    "surveyType": "15",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -8562,11 +8669,12 @@
     "hamlet": "Tổ 19, ấp Sóc Cung",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 15,
-    "surveyType": "Lại",
+    "surveyType": "15",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Vật tư nông nghiệp"
+      "Vật tư nông nghiệp",
+      "Phân bón"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -8611,11 +8719,12 @@
     "hamlet": "Tổ 20, ấp Sóc Cung",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 15,
-    "surveyType": "Lại",
+    "surveyType": "15",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Vật tư nông nghiệp"
+      "Vật tư nông nghiệp",
+      "Phân bón"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -8660,7 +8769,7 @@
     "hamlet": "Tổ 2 ấp Tà Tây",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 15,
-    "surveyType": "Lại",
+    "surveyType": "15",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -8709,7 +8818,7 @@
     "hamlet": "Ấp Tà Tây",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 15,
-    "surveyType": "Lại",
+    "surveyType": "15",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -8758,7 +8867,7 @@
     "hamlet": "Tổ 8, ấp Sóc Cung",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 15,
-    "surveyType": "Lại",
+    "surveyType": "15",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -8807,7 +8916,7 @@
     "hamlet": "Đường 30/4",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 15,
-    "surveyType": "Lại",
+    "surveyType": "15",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -8856,7 +8965,7 @@
     "hamlet": "Tổ 19 ấp Tà Tây",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 15,
-    "surveyType": "Lại",
+    "surveyType": "15",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -8905,11 +9014,12 @@
     "hamlet": "Ấp Trung Thành",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 15,
-    "surveyType": "Lại",
+    "surveyType": "15",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Vật tư nông nghiệp"
+      "Vật tư nông nghiệp",
+      "Phân bón"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -8954,11 +9064,12 @@
     "hamlet": "Nguyễn Thị Định",
     "ward": "Phường Rạch Giá",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Tân dược"
+      "Tân dược",
+      "Đông y"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -9003,7 +9114,7 @@
     "hamlet": "Nguyễn Thị Định",
     "ward": "Phường Rạch Giá",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -9052,7 +9163,7 @@
     "hamlet": "Huỳnh Tấn Phát",
     "ward": "Phường Rạch Giá",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -9101,7 +9212,7 @@
     "hamlet": "KP Vĩnh Viễn",
     "ward": "Phường Rạch Giá",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -9150,7 +9261,7 @@
     "hamlet": "Huỳnh Tấn Phát",
     "ward": "Phường Rạch Giá",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -9197,11 +9308,12 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Điện máy"
+      "Điện máy",
+      "Trang trí nội thất"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -9246,12 +9358,13 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Xăng dầu",
-      "Phân bón"
+      "Phân bón",
+      "Thuốc BVTV"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -9296,14 +9409,16 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Mỹ phẫm",
       "Đồng hồ",
       "Quần áo",
-      "Điện thoại"
+      "Điện thoại",
+      "Mắt kính",
+      "Điện gia dụng"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -9348,11 +9463,12 @@
     "hamlet": "ấp Ranh Hạt",
     "ward": "xã Bình Giang",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Điện thoại"
+      "Điện thoại",
+      "Điện gia dụng"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -9397,11 +9513,13 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Điện thoại"
+      "Điện thoại",
+      "Điện gia dụng",
+      "Điện máy"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -9446,12 +9564,13 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Sản xuất bánh phở, bún",
-      "Tân dược"
+      "Tân dược",
+      "Đông y"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -9496,12 +9615,14 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Điện thoại",
-      "Dịch vụ ăn uống"
+      "Dịch vụ ăn uống",
+      "Điện gia dụng",
+      "Vật tư đồ sắt"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -9546,11 +9667,12 @@
     "hamlet": "ấp Bình Hòa",
     "ward": "xã Bình Giang",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Điện thoại"
+      "Điện thoại",
+      "Điện gia dụng"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -9595,11 +9717,12 @@
     "hamlet": "ấp Bình Hòa",
     "ward": "xã Bình Giang",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Điện gia dụng"
+      "Điện gia dụng",
+      "Vật liệu xây dựng"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -9644,11 +9767,12 @@
     "hamlet": "ấp Bình Hòa",
     "ward": "xã Bình Giang",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Điện máy"
+      "Điện máy",
+      "Trang trí nội thất"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -9693,12 +9817,13 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Xăng dầu",
-      "Phân bón"
+      "Phân bón",
+      "Thuốc BVTV"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -9743,11 +9868,12 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Sản xuất bánh phở, bún"
+      "Sản xuất bánh phở, bún",
+      "Tân dược"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -9792,11 +9918,12 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Điện gia dụng"
+      "Điện gia dụng",
+      "Vật liệu xây dựng"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -9841,7 +9968,7 @@
     "hamlet": "Nhà lồng Chợ Phi Thông",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -9890,10 +10017,12 @@
     "hamlet": "Chợ phi Thông",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
-    "industries": [],
+    "industries": [
+      "Điện máy"
+    ],
     "note": "X",
     "status": "Mua bán vải sợi",
     "team": "Đội 2"
@@ -9937,10 +10066,12 @@
     "hamlet": "Ấp Tà Tây",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
-    "industries": [],
+    "industries": [
+      "Quần áo"
+    ],
     "note": "",
     "status": "Đang hoạt động",
     "team": "Đội 2"
@@ -9984,7 +10115,7 @@
     "hamlet": "Chợ phi Thông",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -10031,7 +10162,7 @@
     "hamlet": "Ấp Tà Tây",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -10080,11 +10211,12 @@
     "hamlet": "Chợ phi Thông",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Mỹ phẫm"
+      "Mỹ phẫm",
+      "Mỹ phẩm"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -10129,11 +10261,12 @@
     "hamlet": "Ấp Tà Tây",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Điện thoại"
+      "Điện thoại",
+      "Sữa"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -10178,7 +10311,7 @@
     "hamlet": "Ấp Tà Tây",
     "ward": "Phường Vĩnh Thông",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -10227,11 +10360,12 @@
     "hamlet": "KP Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Tân dược"
+      "Tân dược",
+      "Mỹ phẩm"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -10276,7 +10410,7 @@
     "hamlet": "KP Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -10325,11 +10459,12 @@
     "hamlet": "KP Sơn Thịnh",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 18,
-    "surveyType": "Lại",
+    "surveyType": "18",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Điện gia dụng"
+      "Điện gia dụng",
+      "LPG"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -10374,10 +10509,12 @@
     "hamlet": "đường Hà Huy Giáp",
     "ward": "phường Rạch Giá",
     "surveyWeek": 21,
-    "surveyType": "Lại",
+    "surveyType": "21",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
-    "industries": [],
+    "industries": [
+      "LPG"
+    ],
     "note": "",
     "status": "Đang hoạt động",
     "team": "Đội 2"
@@ -10421,7 +10558,7 @@
     "hamlet": "đường Nguyễn Chí Thanh",
     "ward": "phường Rạch Giá",
     "surveyWeek": 21,
-    "surveyType": "Lại",
+    "surveyType": "21",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -10470,7 +10607,7 @@
     "hamlet": "chợ Vĩnh Bảo",
     "ward": "phường Rạch Giá",
     "surveyWeek": 21,
-    "surveyType": "Lại",
+    "surveyType": "21",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -10519,7 +10656,7 @@
     "hamlet": "đường Nguyễn Trung Trực",
     "ward": "phường Rạch Giá",
     "surveyWeek": 21,
-    "surveyType": "Lại",
+    "surveyType": "21",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -10568,7 +10705,7 @@
     "hamlet": "đường Mạc Đỉnh Chi",
     "ward": "phường Rạch Giá",
     "surveyWeek": 21,
-    "surveyType": "Lại",
+    "surveyType": "21",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -10617,7 +10754,7 @@
     "hamlet": "ấp Kênh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 21,
-    "surveyType": "Lại",
+    "surveyType": "21",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -10664,7 +10801,7 @@
     "hamlet": "",
     "ward": "xã Bình Giang",
     "surveyWeek": 21,
-    "surveyType": "Lại",
+    "surveyType": "21",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -10715,11 +10852,12 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 21,
-    "surveyType": "Lại",
+    "surveyType": "21",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Quần áo"
+      "Quần áo",
+      "Điện thoại"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -10764,11 +10902,12 @@
     "hamlet": "ấp Ranh Hạt",
     "ward": "xã Bình Giang",
     "surveyWeek": 21,
-    "surveyType": "Lại",
+    "surveyType": "21",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Điện gia dụng"
+      "Điện gia dụng",
+      "Vật liệu xây dựng"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -10813,12 +10952,13 @@
     "hamlet": "ấp Ranh Hạt",
     "ward": "xã Bình Giang",
     "surveyWeek": 21,
-    "surveyType": "Lại",
+    "surveyType": "21",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Điện thoại",
-      "Dịch vụ ăn uống"
+      "Dịch vụ ăn uống",
+      "Vật tư đồ sắt"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -10863,7 +11003,7 @@
     "hamlet": "KP Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 21,
-    "surveyType": "Lại",
+    "surveyType": "21",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -10912,7 +11052,7 @@
     "hamlet": "KP Sơn Tiến",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 21,
-    "surveyType": "Lại",
+    "surveyType": "21",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -10961,7 +11101,7 @@
     "hamlet": "KP Thành Công",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 21,
-    "surveyType": "Lại",
+    "surveyType": "21",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -11010,11 +11150,13 @@
     "hamlet": "KP Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 21,
-    "surveyType": "Lại",
+    "surveyType": "21",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Tân dược"
+      "Tân dược",
+      "Sữa",
+      "Mỹ phẩm"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -11059,7 +11201,7 @@
     "hamlet": "KP Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 21,
-    "surveyType": "Lại",
+    "surveyType": "21",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -11106,7 +11248,7 @@
     "hamlet": "Điện Biên Phủ",
     "ward": "phường Rạch Giá",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -11155,7 +11297,7 @@
     "hamlet": "Nguyễn Bỉnh Khiêm",
     "ward": "phường Rạch Giá",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -11204,10 +11346,12 @@
     "hamlet": "Mạc Cửu",
     "ward": "phường Rạch Giá",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
-    "industries": [],
+    "industries": [
+      "Điện máy"
+    ],
     "note": "",
     "status": "Đang hoạt động",
     "team": "Đội 2"
@@ -11251,7 +11395,7 @@
     "hamlet": "Mạc Cửu",
     "ward": "phường Rạch Giá",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -11298,11 +11442,12 @@
     "hamlet": "ấp Thuận Tiến",
     "ward": "xã Bình Sơn",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Sản xuất bánh phở, bún"
+      "Sản xuất bánh phở, bún",
+      "Tân dược"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -11347,7 +11492,7 @@
     "hamlet": "ấp Thuận Tiến",
     "ward": "xã Bình Sơn",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -11399,7 +11544,7 @@
     "hamlet": "ấp Thuận Tiến",
     "ward": "xã Bình Sơn",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -11448,11 +11593,12 @@
     "hamlet": "ấp Thuận Tiến",
     "ward": "xã Bình Sơn",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Sản xuất bánh phở, bún"
+      "Sản xuất bánh phở, bún",
+      "Tân dược"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -11497,7 +11643,7 @@
     "hamlet": "ấp Bình Thuận",
     "ward": "xã Bình Sơn",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -11549,11 +11695,12 @@
     "hamlet": "ấp Thuận Tiến",
     "ward": "xã Bình Sơn",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Dịch vụ lưu trú (Khách sạn)"
+      "Dịch vụ lưu trú (Khách sạn)",
+      "Dịch vụ lưu trú (Nhà trọ)"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -11598,7 +11745,7 @@
     "hamlet": "ấp Thuận Tiến",
     "ward": "xã Bình Sơn",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -11650,7 +11797,7 @@
     "hamlet": "Ấp Thuận Tiến",
     "ward": "xã Bình Sơn",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -11697,12 +11844,13 @@
     "hamlet": "ấp Bình Thuận",
     "ward": "xã Bình Sơn",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Xăng dầu",
-      "Phân bón"
+      "Phân bón",
+      "Thuốc BVTV"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -11747,7 +11895,7 @@
     "hamlet": "Ấp Thuận Tiến",
     "ward": "xã Bình Sơn",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -11758,7 +11906,7 @@
   {
     "id": 241,
     "stt": 241,
-    "facilityType": "Cá nhân",
+    "facilityType": "Tổ chức",
     "rawType": "Cá nhân",
     "signboardName": "",
     "registeredName": "Công ty TNHH Thương mại Dịch vụ Viễn Thông Hồng Khánh",
@@ -11794,7 +11942,7 @@
     "hamlet": "Ấp Thuận Hòa",
     "ward": "xã Bình Sơn",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -11805,7 +11953,7 @@
   {
     "id": 242,
     "stt": 242,
-    "facilityType": "Cá nhân",
+    "facilityType": "Tổ chức",
     "rawType": "Cá nhân",
     "signboardName": "",
     "registeredName": "Công ty TNHH Đóng Tàu Trần Hiên",
@@ -11841,10 +11989,12 @@
     "hamlet": "Ấp Bình Thuận",
     "ward": "xã Bình Sơn",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
-    "industries": [],
+    "industries": [
+      "Sữa"
+    ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
     "team": "Đội 2"
@@ -11888,7 +12038,7 @@
     "hamlet": "KP Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -11937,11 +12087,12 @@
     "hamlet": "KP Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Mỹ phẫm"
+      "Mỹ phẫm",
+      "Mỹ phẩm"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -11986,11 +12137,12 @@
     "hamlet": "",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Thực phẩm công thương quản lý"
+      "Thực phẩm công thương quản lý",
+      "Mỹ phẩm"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -12035,11 +12187,12 @@
     "hamlet": "KP Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Quần áo"
+      "Quần áo",
+      "Sữa"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -12084,7 +12237,7 @@
     "hamlet": "TTTM",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -12133,7 +12286,7 @@
     "hamlet": "KP Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -12182,7 +12335,7 @@
     "hamlet": "KP Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -12231,7 +12384,7 @@
     "hamlet": "TTTM",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -12278,10 +12431,12 @@
     "hamlet": "TTTM Sóc Sơn",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
-    "industries": [],
+    "industries": [
+      "Trang trí nội thất"
+    ],
     "note": "X",
     "status": "Văn phòng phẩm",
     "team": "Đội 2"
@@ -12325,7 +12480,7 @@
     "hamlet": "số 8, KP Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -12374,11 +12529,12 @@
     "hamlet": "KP Thành Công",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "LPG"
+      "LPG",
+      "Xăng dầu"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -12423,11 +12579,12 @@
     "hamlet": "KP Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Thuốc BVTV"
+      "Thuốc BVTV",
+      "Phân bón"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -12472,7 +12629,7 @@
     "hamlet": "khu phố Sơn Thịnh",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 22,
-    "surveyType": "Lại",
+    "surveyType": "22",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -12521,7 +12678,7 @@
     "hamlet": "đường Nguyễn Trung Trực",
     "ward": "phường Rạch Giá",
     "surveyWeek": 23,
-    "surveyType": "Lại",
+    "surveyType": "23",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -12570,7 +12727,7 @@
     "hamlet": "đường Cách Mạng Tháng Tám",
     "ward": "phường Rạch Giá",
     "surveyWeek": 23,
-    "surveyType": "Lại",
+    "surveyType": "23",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -12620,7 +12777,7 @@
     "hamlet": "đường Trần Phú",
     "ward": "phường Rạch Giá",
     "surveyWeek": 23,
-    "surveyType": "Lại",
+    "surveyType": "23",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -12669,7 +12826,7 @@
     "hamlet": "đường Nguyễn Trung Trực",
     "ward": "phường Rạch Giá",
     "surveyWeek": 23,
-    "surveyType": "Lại",
+    "surveyType": "23",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -12719,11 +12876,12 @@
     "hamlet": "ấp Thuận Hòa",
     "ward": "xã Bình Sơn",
     "surveyWeek": 23,
-    "surveyType": "Lại",
+    "surveyType": "23",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Điện gia dụng"
+      "Điện gia dụng",
+      "Vật liệu xây dựng"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -12768,11 +12926,12 @@
     "hamlet": "ấp Bình Thuận",
     "ward": "xã Bình Sơn",
     "surveyWeek": 23,
-    "surveyType": "Lại",
+    "surveyType": "23",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Điện gia dụng"
+      "Điện gia dụng",
+      "Vật liệu xây dựng"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -12817,7 +12976,7 @@
     "hamlet": "ấp Thuận Hòa",
     "ward": "Bình Sơn",
     "surveyWeek": 23,
-    "surveyType": "Lại",
+    "surveyType": "23",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -12866,11 +13025,12 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 23,
-    "surveyType": "Lại",
+    "surveyType": "23",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "LPG"
+      "LPG",
+      "Xăng dầu"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -12915,11 +13075,12 @@
     "hamlet": "ấp Bình Hòa",
     "ward": "xã Bình Giang",
     "surveyWeek": 23,
-    "surveyType": "Lại",
+    "surveyType": "23",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Xăng dầu"
+      "Xăng dầu",
+      "Phân bón"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -12964,7 +13125,7 @@
     "hamlet": "",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 23,
-    "surveyType": "Lại",
+    "surveyType": "23",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -13013,7 +13174,7 @@
     "hamlet": "",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 23,
-    "surveyType": "Lại",
+    "surveyType": "23",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -13062,7 +13223,7 @@
     "hamlet": "",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 23,
-    "surveyType": "Lại",
+    "surveyType": "23",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -13111,7 +13272,7 @@
     "hamlet": "",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 23,
-    "surveyType": "Lại",
+    "surveyType": "23",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -13161,7 +13322,7 @@
     "hamlet": "",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 23,
-    "surveyType": "Lại",
+    "surveyType": "23",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -13210,10 +13371,12 @@
     "hamlet": "đường Lâm Quang Ky",
     "ward": "phường Rạch Giá",
     "surveyWeek": 24,
-    "surveyType": "Mới",
+    "surveyType": "24",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
-    "industries": [],
+    "industries": [
+      "LPG"
+    ],
     "note": "",
     "status": "Đang hoạt động",
     "team": "Đội 2"
@@ -13257,7 +13420,7 @@
     "hamlet": "đường Hồ Văn Huê",
     "ward": "phường Rạch Giá",
     "surveyWeek": 24,
-    "surveyType": "Mới",
+    "surveyType": "24",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -13304,7 +13467,7 @@
     "hamlet": "Mai Thị Hồng Hạnh",
     "ward": "phường Rạch Giá",
     "surveyWeek": 24,
-    "surveyType": "Lại",
+    "surveyType": "24",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -13351,7 +13514,7 @@
     "hamlet": "đường Nguyễn Trung Trực",
     "ward": "phường Rạch Giá",
     "surveyWeek": 24,
-    "surveyType": "Lại",
+    "surveyType": "24",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -13400,7 +13563,7 @@
     "hamlet": "khu phố Chòm Sao",
     "ward": "xã Hòn Đất",
     "surveyWeek": 24,
-    "surveyType": "Lại",
+    "surveyType": "24",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -13447,12 +13610,14 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 24,
-    "surveyType": "Lại",
+    "surveyType": "24",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Vật liệu xây dựng",
-      "Xe oto"
+      "Xe oto",
+      "Dịch vụ lưu trú (Khách sạn)",
+      "Vàng, bạc"
     ],
     "note": "Đang hoạt động",
     "status": "X",
@@ -13497,11 +13662,12 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 24,
-    "surveyType": "Lại",
+    "surveyType": "24",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Quần áo"
+      "Quần áo",
+      "Điện thoại"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -13546,11 +13712,12 @@
     "hamlet": "khu phố Đường Hòn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 24,
-    "surveyType": "Lại",
+    "surveyType": "24",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Thức ăn thủy sản"
+      "Thức ăn thủy sản",
+      "Mỹ phẩm"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -13595,11 +13762,12 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 24,
-    "surveyType": "Lại",
+    "surveyType": "24",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Xe oto"
+      "Xe oto",
+      "Vàng, bạc"
     ],
     "note": "Đang hoạt động",
     "status": "X",
@@ -13608,7 +13776,7 @@
   {
     "id": 279,
     "stt": 279,
-    "facilityType": "Cá nhân",
+    "facilityType": "Tổ chức",
     "rawType": "Tố chức",
     "signboardName": "",
     "registeredName": "Cty TNHH Đại Thành Phát Vĩnh Thông",
@@ -13644,7 +13812,7 @@
     "hamlet": "ấp Hương Giang",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 24,
-    "surveyType": "Mới",
+    "surveyType": "24",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -13691,10 +13859,12 @@
     "hamlet": "ấp Hương Giang",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 24,
-    "surveyType": "Mới",
+    "surveyType": "24",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
-    "industries": [],
+    "industries": [
+      "Vàng, bạc"
+    ],
     "note": "",
     "status": "Đang hoạt động",
     "team": "Đội 2"
@@ -13738,11 +13908,12 @@
     "hamlet": "KP Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 24,
-    "surveyType": "Lại",
+    "surveyType": "24",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Điện thoại"
+      "Điện thoại",
+      "Điện gia dụng"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -13787,7 +13958,7 @@
     "hamlet": "KP Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 24,
-    "surveyType": "Lại",
+    "surveyType": "24",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -13836,11 +14007,12 @@
     "hamlet": "KP Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 24,
-    "surveyType": "Lại",
+    "surveyType": "24",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Quần áo"
+      "Quần áo",
+      "Sữa"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -13885,7 +14057,7 @@
     "hamlet": "Số 251",
     "ward": "phường Rạch Giá",
     "surveyWeek": 25,
-    "surveyType": "Lại",
+    "surveyType": "25",
     "officerArea": "Nguyễn Viết Chinh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -13932,7 +14104,7 @@
     "hamlet": "đường Nguyễn Trung Trực",
     "ward": "phường Rạch Giá",
     "surveyWeek": 25,
-    "surveyType": "Lại",
+    "surveyType": "25",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -13979,7 +14151,7 @@
     "hamlet": "đường Cách Mạng Tháng Tám",
     "ward": "phường Rạch Giá",
     "surveyWeek": 25,
-    "surveyType": "Lại",
+    "surveyType": "25",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -14026,7 +14198,7 @@
     "hamlet": "đường Quang Trung",
     "ward": "phường Rạch Giá",
     "surveyWeek": 25,
-    "surveyType": "Lại",
+    "surveyType": "25",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -14075,7 +14247,7 @@
     "hamlet": "đường Mạc Cửu",
     "ward": "phường Rạch Giá",
     "surveyWeek": 25,
-    "surveyType": "Lại",
+    "surveyType": "25",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -14124,7 +14296,7 @@
     "hamlet": "",
     "ward": "phường Rạch Giá",
     "surveyWeek": 25,
-    "surveyType": "Lại",
+    "surveyType": "25",
     "officerArea": "Nguyễn Viết Chinh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -14171,7 +14343,7 @@
     "hamlet": "",
     "ward": "phường Rạch Giá",
     "surveyWeek": 25,
-    "surveyType": "Lại",
+    "surveyType": "25",
     "officerArea": "Nguyễn Viết Chinh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -14218,10 +14390,12 @@
     "hamlet": "",
     "ward": "phường Rạch Giá",
     "surveyWeek": 25,
-    "surveyType": "Lại",
+    "surveyType": "25",
     "officerArea": "Nguyễn Viết Chinh",
     "officerInput": "Lê Minh Thành",
-    "industries": [],
+    "industries": [
+      "Xăng dầu"
+    ],
     "note": "",
     "status": "Đang hoạt động",
     "team": "Đội 2"
@@ -14265,11 +14439,12 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 25,
-    "surveyType": "Lại",
+    "surveyType": "25",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Xe oto"
+      "Xe oto",
+      "Vàng, bạc"
     ],
     "note": "Đang hoạt động",
     "status": "X",
@@ -14314,11 +14489,12 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 25,
-    "surveyType": "Lại",
+    "surveyType": "25",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Xe oto"
+      "Xe oto",
+      "Vàng, bạc"
     ],
     "note": "Đang hoạt động",
     "status": "X",
@@ -14363,11 +14539,12 @@
     "hamlet": "ấp Bình Hòa",
     "ward": "xã Bình Giang",
     "surveyWeek": 25,
-    "surveyType": "Lại",
+    "surveyType": "25",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Điện gia dụng"
+      "Điện gia dụng",
+      "Vật liệu xây dựng"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -14412,11 +14589,12 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 25,
-    "surveyType": "Lại",
+    "surveyType": "25",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Xe oto"
+      "Xe oto",
+      "Vàng, bạc"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -14461,11 +14639,12 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 25,
-    "surveyType": "Lại",
+    "surveyType": "25",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "LPG"
+      "LPG",
+      "Xăng dầu"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -14510,7 +14689,7 @@
     "hamlet": "ấp Sơn Thịnh",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 25,
-    "surveyType": "Lại",
+    "surveyType": "25",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -14557,7 +14736,7 @@
     "hamlet": "khu phố Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 25,
-    "surveyType": "Lại",
+    "surveyType": "25",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -14606,7 +14785,7 @@
     "hamlet": "khu phố Thành Công",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 25,
-    "surveyType": "Lại",
+    "surveyType": "25",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -14655,7 +14834,7 @@
     "hamlet": "khu phố Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 25,
-    "surveyType": "Lại",
+    "surveyType": "25",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -14704,7 +14883,7 @@
     "hamlet": "ấp Sơn Thịnh",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 25,
-    "surveyType": "Lại",
+    "surveyType": "25",
     "officerArea": "Nguyễn Ngọc Châu",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -14753,7 +14932,7 @@
     "hamlet": "",
     "ward": "",
     "surveyWeek": 26,
-    "surveyType": "Mới",
+    "surveyType": "26",
     "officerArea": "",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -14800,7 +14979,7 @@
     "hamlet": "",
     "ward": "",
     "surveyWeek": 26,
-    "surveyType": "Mới",
+    "surveyType": "26",
     "officerArea": "",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -14847,7 +15026,7 @@
     "hamlet": "",
     "ward": "",
     "surveyWeek": 26,
-    "surveyType": "Mới",
+    "surveyType": "26",
     "officerArea": "",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -14894,7 +15073,7 @@
     "hamlet": "",
     "ward": "",
     "surveyWeek": 27,
-    "surveyType": "Mới",
+    "surveyType": "27",
     "officerArea": "",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -14941,7 +15120,7 @@
     "hamlet": "",
     "ward": "",
     "surveyWeek": 27,
-    "surveyType": "Mới",
+    "surveyType": "27",
     "officerArea": "",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -14988,7 +15167,7 @@
     "hamlet": "",
     "ward": "",
     "surveyWeek": 27,
-    "surveyType": "Mới",
+    "surveyType": "27",
     "officerArea": "",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -15035,7 +15214,7 @@
     "hamlet": "",
     "ward": "",
     "surveyWeek": 27,
-    "surveyType": "Mới",
+    "surveyType": "27",
     "officerArea": "",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -15082,11 +15261,13 @@
     "hamlet": "đường Mạc Cửu",
     "ward": "phường Rạch Giá",
     "surveyWeek": 28,
-    "surveyType": "Lại",
+    "surveyType": "28",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Bia, nướt giải khát"
+      "Bia, nướt giải khát",
+      "Rượu",
+      "Bia, nước giải khát."
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -15131,10 +15312,12 @@
     "hamlet": "Mai Thị Hồng Hạnh",
     "ward": "phường Rạch Giá",
     "surveyWeek": 28,
-    "surveyType": "Lại",
+    "surveyType": "28",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
-    "industries": [],
+    "industries": [
+      "Điện thoại"
+    ],
     "note": "",
     "status": "Đang hoạt động",
     "team": "Đội 2"
@@ -15178,10 +15361,12 @@
     "hamlet": "Mai Thị Hồng Hạnh",
     "ward": "phường Rạch Giá",
     "surveyWeek": 28,
-    "surveyType": "Lại",
+    "surveyType": "28",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
-    "industries": [],
+    "industries": [
+      "Mắt kính"
+    ],
     "note": "",
     "status": "Đang hoạt động",
     "team": "Đội 2"
@@ -15225,7 +15410,7 @@
     "hamlet": "đường Cao Bá Quát",
     "ward": "phường Rạch Giá",
     "surveyWeek": 28,
-    "surveyType": "Lại",
+    "surveyType": "28",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -15274,7 +15459,7 @@
     "hamlet": "chợ Bắc Sơn",
     "ward": "phường Rạch Giá",
     "surveyWeek": 28,
-    "surveyType": "Lại",
+    "surveyType": "28",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -15321,11 +15506,12 @@
     "hamlet": "ấp Thuận Hòa",
     "ward": "xã Bình Sơn",
     "surveyWeek": 28,
-    "surveyType": "Lại",
+    "surveyType": "28",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "LPG"
+      "LPG",
+      "Xăng dầu"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -15370,11 +15556,12 @@
     "hamlet": "ấp Thuận Tiến",
     "ward": "xã Bình Sơn",
     "surveyWeek": 28,
-    "surveyType": "Lại",
+    "surveyType": "28",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "LPG"
+      "LPG",
+      "Xăng dầu"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -15419,7 +15606,7 @@
     "hamlet": "ấp Thuận Hòa",
     "ward": "xã Bình Sơn",
     "surveyWeek": 28,
-    "surveyType": "Lại",
+    "surveyType": "28",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -15472,7 +15659,7 @@
     "hamlet": "Ấp Thuận Hòa",
     "ward": "xã Bình Sơn",
     "surveyWeek": 28,
-    "surveyType": "Lại",
+    "surveyType": "28",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -15519,7 +15706,7 @@
     "hamlet": "ấp Cản Đất",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 28,
-    "surveyType": "Mới",
+    "surveyType": "28",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -15568,11 +15755,12 @@
     "hamlet": "Khu phố Sơn Thịnh,",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 28,
-    "surveyType": "Lại",
+    "surveyType": "28",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Vật tư đồ sắt"
+      "Vật tư đồ sắt",
+      "Điện gia dụng"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -15617,7 +15805,7 @@
     "hamlet": "ấp Phước Tân,",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 28,
-    "surveyType": "Lại",
+    "surveyType": "28",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -15667,7 +15855,7 @@
     "hamlet": "Mạc Cửu",
     "ward": "phường Rạch Giá",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -15714,7 +15902,7 @@
     "hamlet": "đường Trần Phú",
     "ward": "phường Rạch Giá",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -15763,7 +15951,7 @@
     "hamlet": "đường Phạm Hùng",
     "ward": "phường Rạch Giá",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -15810,7 +15998,7 @@
     "hamlet": "khu phố Phi Kinh",
     "ward": "phường Rạch Giá",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -15859,7 +16047,7 @@
     "hamlet": "ấp Bình Thuận",
     "ward": "xã Bình Sơn",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -15908,7 +16096,7 @@
     "hamlet": "Ấp Thuận Hòa",
     "ward": "xã Bình Sơn",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -15955,7 +16143,7 @@
     "hamlet": "Ấp Vàm Rầy",
     "ward": "xã Bình Sơn",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -16004,7 +16192,7 @@
     "hamlet": "Chợ Bình Sơn",
     "ward": "xã Bình Sơn",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -16053,7 +16241,7 @@
     "hamlet": "khu phố Tân Hưng",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -16100,10 +16288,13 @@
     "hamlet": "khu phố Tà Tây",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
-    "industries": [],
+    "industries": [
+      "Phân bón",
+      "Thuốc BVTV"
+    ],
     "note": "",
     "status": "Đang hoạt động",
     "team": "Đội 2"
@@ -16147,7 +16338,7 @@
     "hamlet": "khu phố Tân Hưng",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -16194,7 +16385,7 @@
     "hamlet": "khu phố Tân Hưng",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -16241,7 +16432,7 @@
     "hamlet": "Nguyễn Thị Định",
     "ward": "phường Rạch Giá",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -16290,7 +16481,7 @@
     "hamlet": "Huỳnh Tấn Phát",
     "ward": "phường Rạch Giá",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -16339,7 +16530,7 @@
     "hamlet": "khu phố Phi Kinh",
     "ward": "phường Rạch Giá",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -16388,7 +16579,7 @@
     "hamlet": "khu phố Vĩnh Viễn",
     "ward": "phường Rạch Giá",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -16435,7 +16626,7 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -16486,7 +16677,7 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -16537,7 +16728,7 @@
     "hamlet": "ấp Ranh Hạt",
     "ward": "xã Bình Giang",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -16588,7 +16779,7 @@
     "hamlet": "ấp Ranh Hạt",
     "ward": "xã Bình Giang",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -16639,7 +16830,7 @@
     "hamlet": "khu phố Tân Điền",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -16686,10 +16877,12 @@
     "hamlet": "chợ Phi Thông",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
-    "industries": [],
+    "industries": [
+      "Mỹ phẩm"
+    ],
     "note": "",
     "status": "Đang hoạt động",
     "team": "Đội 2"
@@ -16733,7 +16926,7 @@
     "hamlet": "khu dân cư vượt lũ",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -16780,10 +16973,12 @@
     "hamlet": "Bùi Văn Dự, chợ Phi Thông",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
-    "industries": [],
+    "industries": [
+      "Mỹ phẩm"
+    ],
     "note": "",
     "status": "Đang hoạt động",
     "team": "Đội 2"
@@ -16827,7 +17022,7 @@
     "hamlet": "đường Lạc Hồng, khu phố Phi Kinh",
     "ward": "phường Rạch Giá",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -16876,7 +17071,7 @@
     "hamlet": "Huỳnh Tấn Phát, khu phố Phi Kinh",
     "ward": "phường Rạch Giá",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -16925,7 +17120,7 @@
     "hamlet": "đường Lạc Hồng nối dài",
     "ward": "phường Rạch Giá",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -16974,7 +17169,7 @@
     "hamlet": "khu phố Phi Kinh",
     "ward": "phường Rạch Giá",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Huỳnh Thị Tuyết Linh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -17023,7 +17218,7 @@
     "hamlet": "ấp Ranh Hạt",
     "ward": "xã Bình Giang",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -17074,7 +17269,7 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -17125,7 +17320,7 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -17176,14 +17371,15 @@
     "hamlet": "ấp Ranh Hạt",
     "ward": "xã Bình Giang",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Vật tư nông nghiệp",
       "Thực phẩm công thương quản lý",
       "Sữa",
-      "Bột, tinh bột"
+      "Bột, tinh bột",
+      "Rượu"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -17228,7 +17424,7 @@
     "hamlet": "khu phố Hưng Giang",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -17275,7 +17471,7 @@
     "hamlet": "khu dân cư vượt lũ",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -17322,7 +17518,7 @@
     "hamlet": "khu phố Tà Tây",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -17369,7 +17565,7 @@
     "hamlet": "Cụm dân cư",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 29,
-    "surveyType": "Lại",
+    "surveyType": "29",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -17418,7 +17614,7 @@
     "hamlet": "khu phố Chòm Sao",
     "ward": "xã Hòn Đất",
     "surveyWeek": 30,
-    "surveyType": "Lại",
+    "surveyType": "30",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -17469,7 +17665,7 @@
     "hamlet": "khu phố Đường Hòn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 30,
-    "surveyType": "Lại",
+    "surveyType": "30",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -17520,7 +17716,7 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 30,
-    "surveyType": "Lại",
+    "surveyType": "30",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -17567,11 +17763,12 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 30,
-    "surveyType": "Lại",
+    "surveyType": "30",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Mắt kính"
+      "Mắt kính",
+      "Quần áo"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -17616,7 +17813,7 @@
     "hamlet": "Ấp Tà Tây",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 30,
-    "surveyType": "Lại",
+    "surveyType": "30",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -17665,7 +17862,7 @@
     "hamlet": "Ấp Tà Tây",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 30,
-    "surveyType": "Lại",
+    "surveyType": "30",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -17714,7 +17911,7 @@
     "hamlet": "Ấp Tà Tây",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 30,
-    "surveyType": "Lại",
+    "surveyType": "30",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -17763,7 +17960,7 @@
     "hamlet": "Chợ phi Thông",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 30,
-    "surveyType": "Lại",
+    "surveyType": "30",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -17812,7 +18009,7 @@
     "hamlet": "Cụm dân cư",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 30,
-    "surveyType": "Lại",
+    "surveyType": "30",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -17861,7 +18058,7 @@
     "hamlet": "Ấp Tà Tây",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 30,
-    "surveyType": "Lại",
+    "surveyType": "30",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -17910,7 +18107,7 @@
     "hamlet": "Ấp Tà Tây",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 30,
-    "surveyType": "Lại",
+    "surveyType": "30",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -17959,7 +18156,7 @@
     "hamlet": "Chợ phi Thông",
     "ward": "phường Vĩnh Thông",
     "surveyWeek": 30,
-    "surveyType": "Lại",
+    "surveyType": "30",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -18008,11 +18205,14 @@
     "hamlet": "khu phố Chòm Sao",
     "ward": "xã Hòn Đất",
     "surveyWeek": 30,
-    "surveyType": "Lại",
+    "surveyType": "30",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Dịch vụ lưu trú (Nhà trọ)"
+      "Dịch vụ lưu trú (Nhà trọ)",
+      "Rượu",
+      "Bia, nước giải khát.",
+      "Dịch vụ ăn uống"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -18057,11 +18257,14 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 30,
-    "surveyType": "Lại",
+    "surveyType": "30",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Dịch vụ lưu trú (Nhà trọ)"
+      "Dịch vụ lưu trú (Nhà trọ)",
+      "Rượu",
+      "Bia, nước giải khát.",
+      "Dịch vụ ăn uống"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -18106,7 +18309,7 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 30,
-    "surveyType": "Lại",
+    "surveyType": "30",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -18153,11 +18356,14 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 30,
-    "surveyType": "Lại",
+    "surveyType": "30",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Dịch vụ lưu trú (Nhà trọ)"
+      "Dịch vụ lưu trú (Nhà trọ)",
+      "Rượu",
+      "Bia, nước giải khát.",
+      "Dịch vụ ăn uống"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -18202,7 +18408,7 @@
     "hamlet": "Huỳnh Tấn Phát",
     "ward": "phường Rạch Giá",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -18251,7 +18457,7 @@
     "hamlet": "Khu phố Vĩnh Phát",
     "ward": "phường Rạch Giá",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -18300,7 +18506,7 @@
     "hamlet": "khu phố Vĩnh Viễn",
     "ward": "phường Rạch Giá",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -18349,7 +18555,7 @@
     "hamlet": "khu phố Vĩnh Viễn",
     "ward": "phường Rạch Giá",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -18398,11 +18604,12 @@
     "hamlet": "ấp Ranh Hạt",
     "ward": "xã Bình Giang",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "LPG"
+      "LPG",
+      "Xăng dầu"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -18447,11 +18654,12 @@
     "hamlet": "ấp Tám Ngàn",
     "ward": "xã Bình Giang",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "LPG"
+      "LPG",
+      "Xăng dầu"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -18496,7 +18704,7 @@
     "hamlet": "ấp Ranh Hạt",
     "ward": "xã Bình Giang",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -18543,7 +18751,7 @@
     "hamlet": "ấp Bình Hòa",
     "ward": "xã Bình Giang",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -18594,7 +18802,7 @@
     "hamlet": "khu phố Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -18641,7 +18849,7 @@
     "hamlet": "khu phố Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -18690,7 +18898,7 @@
     "hamlet": "khu phố Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -18737,7 +18945,7 @@
     "hamlet": "khu phố Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -18786,7 +18994,7 @@
     "hamlet": "khu phố Dãy Óc",
     "ward": "phường Rạch Giá",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -18835,7 +19043,7 @@
     "hamlet": "Huỳnh Tấn Phát",
     "ward": "phường Rạch Giá",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -18884,7 +19092,7 @@
     "hamlet": "Huỳnh Tấn Phát",
     "ward": "phường Rạch Giá",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -18931,11 +19139,12 @@
     "hamlet": "khu phố Vĩnh Viễn",
     "ward": "phường Rạch Giá",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Thành Đầy",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Phân bón"
+      "Phân bón",
+      "Thuốc BVTV"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -18980,14 +19189,15 @@
     "hamlet": "ấp Bình Hòa",
     "ward": "xã Bình Giang",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Vật tư nông nghiệp",
       "Bia, nướt giải khát",
       "Sữa",
-      "Bột, tinh bột"
+      "Bột, tinh bột",
+      "Rượu"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -19032,11 +19242,12 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Sản xuất bánh phở, bún"
+      "Sản xuất bánh phở, bún",
+      "Tân dược"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -19081,7 +19292,7 @@
     "hamlet": "ấp Tám Ngàn",
     "ward": "xã Bình Giang",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -19128,11 +19339,12 @@
     "hamlet": "ấp Kinh 4",
     "ward": "xã Bình Giang",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Thuốc thú y gia súc"
+      "Thuốc thú y gia súc",
+      "Thức ăn gia súc, gia cầm"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -19177,7 +19389,7 @@
     "hamlet": "",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -19226,7 +19438,7 @@
     "hamlet": "Trung tâm thương mại Sóc Sơn",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -19273,7 +19485,7 @@
     "hamlet": "Trung tâm thương mại Sóc Sơn",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -19320,7 +19532,7 @@
     "hamlet": "Trung tâm thương mại Sóc Sơn",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -19369,7 +19581,7 @@
     "hamlet": "ấp Bình Thuận",
     "ward": "xã Bình Sơn",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -19418,10 +19630,12 @@
     "hamlet": "ấp Thuận Tiến",
     "ward": "xã Bình Sơn",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
-    "industries": [],
+    "industries": [
+      "Trang trí nội thất"
+    ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
     "team": "Đội 2"
@@ -19465,7 +19679,7 @@
     "hamlet": "ấp Thuận Tiến",
     "ward": "xã Bình Sơn",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -19514,7 +19728,7 @@
     "hamlet": "ấp Bình Thuận",
     "ward": "xã Bình Sơn",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -19563,11 +19777,12 @@
     "hamlet": "Trung tâm Thương Mại",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Mỹ phẫm"
+      "Mỹ phẫm",
+      "Mỹ phẩm"
     ],
     "note": "X",
     "status": "Giầy dép",
@@ -19612,7 +19827,7 @@
     "hamlet": "Trung tâm Thương Mại",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -19661,7 +19876,7 @@
     "hamlet": "khu phố Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -19708,7 +19923,7 @@
     "hamlet": "khu phố Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -19755,7 +19970,7 @@
     "hamlet": "Chợ Sóc Sơn",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -19804,7 +20019,7 @@
     "hamlet": "ấp Thuận Tiến",
     "ward": "Bình Sơn",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -19851,7 +20066,7 @@
     "hamlet": "ấp Thuận Hòa",
     "ward": "Bình Sơn",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -19898,7 +20113,7 @@
     "hamlet": "ấp Thuận Tiến",
     "ward": "Bình Sơn",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -19947,7 +20162,7 @@
     "hamlet": "ấp Thuận Tiến",
     "ward": "Bình Sơn",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -19994,7 +20209,7 @@
     "hamlet": "",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -20041,7 +20256,7 @@
     "hamlet": "",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -20090,7 +20305,7 @@
     "hamlet": "khu phố Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -20137,7 +20352,7 @@
     "hamlet": "",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -20184,7 +20399,7 @@
     "hamlet": "",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 32,
-    "surveyType": "Lại",
+    "surveyType": "32",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -20231,7 +20446,7 @@
     "hamlet": "ấp Thuận Tiến",
     "ward": "xã Bình Sơn",
     "surveyWeek": 33,
-    "surveyType": "Lại",
+    "surveyType": "33",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -20280,7 +20495,7 @@
     "hamlet": "ấp Thuận Tiến",
     "ward": "xã Bình Sơn",
     "surveyWeek": 33,
-    "surveyType": "Lại",
+    "surveyType": "33",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -20329,7 +20544,7 @@
     "hamlet": "ấp Thuận Tiến",
     "ward": "xã Bình Sơn",
     "surveyWeek": 33,
-    "surveyType": "Lại",
+    "surveyType": "33",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -20376,7 +20591,7 @@
     "hamlet": "ấp Thuận Tiến",
     "ward": "xã Bình Sơn",
     "surveyWeek": 33,
-    "surveyType": "Lại",
+    "surveyType": "33",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -20423,7 +20638,7 @@
     "hamlet": "ấp Mỹ Hòa",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 33,
-    "surveyType": "Lại",
+    "surveyType": "33",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -20470,7 +20685,7 @@
     "hamlet": "",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 33,
-    "surveyType": "Lại",
+    "surveyType": "33",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -20517,7 +20732,7 @@
     "hamlet": "",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 33,
-    "surveyType": "Lại",
+    "surveyType": "33",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -20564,7 +20779,7 @@
     "hamlet": "",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 33,
-    "surveyType": "Lại",
+    "surveyType": "33",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -20611,7 +20826,7 @@
     "hamlet": "ấp Thuận Hòa",
     "ward": "xã Bình Sơn",
     "surveyWeek": 33,
-    "surveyType": "Lại",
+    "surveyType": "33",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -20658,7 +20873,7 @@
     "hamlet": "ấp Thuận Tiến",
     "ward": "xã Bình Sơn",
     "surveyWeek": 33,
-    "surveyType": "Lại",
+    "surveyType": "33",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -20707,7 +20922,7 @@
     "hamlet": "ấp Thuận Hòa",
     "ward": "xã Bình Sơn",
     "surveyWeek": 33,
-    "surveyType": "Lại",
+    "surveyType": "33",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -20756,7 +20971,7 @@
     "hamlet": "ấp Thuận Hòa",
     "ward": "xã Bình Sơn",
     "surveyWeek": 33,
-    "surveyType": "Lại",
+    "surveyType": "33",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -20805,7 +21020,7 @@
     "hamlet": "Đường số 1",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 33,
-    "surveyType": "Lại",
+    "surveyType": "33",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -20854,7 +21069,7 @@
     "hamlet": "",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 33,
-    "surveyType": "Lại",
+    "surveyType": "33",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -20901,7 +21116,7 @@
     "hamlet": "",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 33,
-    "surveyType": "Lại",
+    "surveyType": "33",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -20948,7 +21163,7 @@
     "hamlet": "",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 33,
-    "surveyType": "Lại",
+    "surveyType": "33",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -20997,7 +21212,7 @@
     "hamlet": "ấp Sơn Tiến",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 33,
-    "surveyType": "Lại",
+    "surveyType": "33",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -21044,7 +21259,7 @@
     "hamlet": "",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 33,
-    "surveyType": "Lại",
+    "surveyType": "33",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -21091,7 +21306,7 @@
     "hamlet": "khu phố Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 33,
-    "surveyType": "Lại",
+    "surveyType": "33",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -21140,7 +21355,7 @@
     "hamlet": "khu phố Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 33,
-    "surveyType": "Lại",
+    "surveyType": "33",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -21189,7 +21404,7 @@
     "hamlet": "khu phố Thành Công",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 33,
-    "surveyType": "Lại",
+    "surveyType": "33",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -21238,7 +21453,7 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -21285,11 +21500,12 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Dịch vụ lưu trú (Khách sạn)"
+      "Dịch vụ lưu trú (Khách sạn)",
+      "Dịch vụ lưu trú (Nhà trọ)"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -21334,7 +21550,7 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -21381,7 +21597,7 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -21430,7 +21646,7 @@
     "hamlet": "khu phố Đường Hòn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -21477,12 +21693,13 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Mắt kính",
-      "Điện thoại"
+      "Điện thoại",
+      "Quần áo"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -21527,7 +21744,7 @@
     "hamlet": "khu phố Chòm Sao",
     "ward": "xã Hòn Đất",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -21576,11 +21793,12 @@
     "hamlet": "khu phố Đường Hòn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Đồng hồ"
+      "Đồng hồ",
+      "Mắt kính"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -21625,11 +21843,12 @@
     "hamlet": "khu phố Đường Hòn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Thức ăn thủy sản"
+      "Thức ăn thủy sản",
+      "Mỹ phẩm"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -21674,11 +21893,12 @@
     "hamlet": "khu phố Đường Hòn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Thuốc lá"
+      "Thuốc lá",
+      "Sữa"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -21723,7 +21943,7 @@
     "hamlet": "khu phố Sơn Tiến",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -21772,7 +21992,7 @@
     "hamlet": "khu phố Sơn Tiến",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -21821,7 +22041,7 @@
     "hamlet": "khu phố Sơn Tiến",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -21868,7 +22088,7 @@
     "hamlet": "khu phố Sơn Tiến",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -21915,7 +22135,7 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -21923,7 +22143,8 @@
       "Rượu",
       "Thuốc lá",
       "Sữa",
-      "Bột, tinh bột"
+      "Bột, tinh bột",
+      "Bia, nước giải khát."
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -21968,14 +22189,16 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Vật tư nông nghiệp",
       "Rượu",
       "Thuốc lá",
-      "Bột, tinh bột"
+      "Bột, tinh bột",
+      "Bia, nước giải khát.",
+      "Sữa"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -22020,11 +22243,12 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Sản xuất bánh phở, bún"
+      "Sản xuất bánh phở, bún",
+      "Tân dược"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -22069,14 +22293,16 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Vật tư nông nghiệp",
       "Rượu",
       "Thuốc lá",
-      "Bột, tinh bột"
+      "Bột, tinh bột",
+      "Bia, nước giải khát.",
+      "Sữa"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -22121,7 +22347,7 @@
     "hamlet": "khu phố Thành Công",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -22170,7 +22396,7 @@
     "hamlet": "Trung tâm thương mại",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -22219,7 +22445,7 @@
     "hamlet": "khu phố Sơn Thịnh",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -22266,7 +22492,7 @@
     "hamlet": "khu phố Thành Công",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -22316,7 +22542,7 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -22366,14 +22592,16 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Vật tư nông nghiệp",
       "Rượu",
       "Thuốc lá",
-      "Bột, tinh bột"
+      "Bột, tinh bột",
+      "Bia, nước giải khát.",
+      "Sữa"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -22418,11 +22646,12 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Mắt kính"
+      "Mắt kính",
+      "Quần áo"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -22467,7 +22696,7 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -22475,7 +22704,9 @@
       "Rượu",
       "Bia, nướt giải khát",
       "Thuốc lá",
-      "Bột, tinh bột"
+      "Bột, tinh bột",
+      "Bia, nước giải khát.",
+      "Sữa"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -22520,7 +22751,7 @@
     "hamlet": "khu phố Sơn Tiến",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -22569,7 +22800,7 @@
     "hamlet": "khu phố Sơn Tiến",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -22618,7 +22849,7 @@
     "hamlet": "khu phố Sơn Tiến",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -22665,7 +22896,7 @@
     "hamlet": "khu phố Sơn Tiến",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -22712,14 +22943,16 @@
     "hamlet": "khu phố Đường Hòn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Vật tư nông nghiệp",
       "Rượu",
       "Thuốc lá",
-      "Bột, tinh bột"
+      "Bột, tinh bột",
+      "Bia, nước giải khát.",
+      "Sữa"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -22764,11 +22997,12 @@
     "hamlet": "khu phố Đường Hòn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Dịch vụ ăn uống"
+      "Dịch vụ ăn uống",
+      "Vật tư đồ sắt"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -22813,10 +23047,12 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
-    "industries": [],
+    "industries": [
+      "Quần áo"
+    ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
     "team": "Đội 2"
@@ -22860,12 +23096,14 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Mỹ phẫm",
-      "Quần áo"
+      "Quần áo",
+      "Đồng hồ",
+      "Điện thoại"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -22910,7 +23148,7 @@
     "hamlet": "khu phố Thành Công",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -22959,7 +23197,7 @@
     "hamlet": "Trung tâm thương mại",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -23008,7 +23246,7 @@
     "hamlet": "khu phố Sơn Thịnh",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -23055,7 +23293,7 @@
     "hamlet": "khu phố Thành Công",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 34,
-    "surveyType": "Lại",
+    "surveyType": "34",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -23105,7 +23343,7 @@
     "hamlet": "khu phố Chòm Sao",
     "ward": "xã Hòn Đất",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -23152,7 +23390,7 @@
     "hamlet": "khu phố Đường Hòn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -23199,7 +23437,7 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -23246,7 +23484,7 @@
     "hamlet": "khu phố Thành Công",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -23295,7 +23533,7 @@
     "hamlet": "ấp Thành Công",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -23345,11 +23583,12 @@
     "hamlet": "khu phố Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Mỹ phẫm"
+      "Mỹ phẫm",
+      "Mỹ phẩm"
     ],
     "note": "",
     "status": "Đang hoạt động",
@@ -23394,11 +23633,12 @@
     "hamlet": "khu phố Đường Hòn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Quần áo"
+      "Quần áo",
+      "Điện thoại"
     ],
     "note": "Đang hoạt động",
     "status": "X",
@@ -23443,7 +23683,7 @@
     "hamlet": "khu phố Sơn Tiến",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -23490,11 +23730,12 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Sản xuất bánh phở, bún"
+      "Sản xuất bánh phở, bún",
+      "Tân dược"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -23539,11 +23780,12 @@
     "hamlet": "khu phố Chòm Sao",
     "ward": "xã Hòn Đất",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Sản xuất bánh phở, bún"
+      "Sản xuất bánh phở, bún",
+      "Tân dược"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -23588,11 +23830,12 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Thức ăn thủy sản"
+      "Thức ăn thủy sản",
+      "Mỹ phẩm"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -23637,7 +23880,7 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -23684,7 +23927,7 @@
     "hamlet": "khu phố Sơn Tiến",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -23733,7 +23976,7 @@
     "hamlet": "khu phố Sơn Tiến",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -23780,7 +24023,7 @@
     "hamlet": "khu phố Sơn Tiến",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -23830,7 +24073,7 @@
     "hamlet": "khu phố Sơn Tiến",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -23880,7 +24123,7 @@
     "hamlet": "khu phố Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -23927,7 +24170,7 @@
     "hamlet": "khu phố Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -23974,7 +24217,7 @@
     "hamlet": "khu phố Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -24024,7 +24267,7 @@
     "hamlet": "khu phố Thị Tứ",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],
@@ -24071,11 +24314,12 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Mắt kính"
+      "Mắt kính",
+      "Quần áo"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -24120,11 +24364,12 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
-      "Thức ăn thủy sản"
+      "Thức ăn thủy sản",
+      "Mỹ phẩm"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -24169,12 +24414,14 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Thức ăn thủy sản",
-      "Mắt kính"
+      "Mắt kính",
+      "Mỹ phẩm",
+      "Quần áo"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -24219,12 +24466,14 @@
     "hamlet": "khu phố Tri Tôn",
     "ward": "xã Hòn Đất",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Minh Thành",
     "officerInput": "Lê Minh Thành",
     "industries": [
       "Thức ăn thủy sản",
-      "Mắt kính"
+      "Mắt kính",
+      "Mỹ phẩm",
+      "Quần áo"
     ],
     "note": "Đang hoạt động",
     "status": "Đang hoạt động",
@@ -24269,7 +24518,7 @@
     "hamlet": "khu phố Sơn Tiến",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -24318,7 +24567,7 @@
     "hamlet": "khu phố Sơn Tiến",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [
@@ -24367,7 +24616,7 @@
     "hamlet": "khu phố Sơn Tiến",
     "ward": "xã Mỹ Thuận",
     "surveyWeek": 35,
-    "surveyType": "Lại",
+    "surveyType": "35",
     "officerArea": "Lê Tuấn Oanh",
     "officerInput": "Lê Minh Thành",
     "industries": [],

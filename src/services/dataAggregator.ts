@@ -5,6 +5,113 @@ export const TEAM_LIST = [
   'Đội 7', 'Đội 8', 'Đội 9', 'Đội 10', 'Đội 11', 'Đội 12'
 ];
 
+export const STANDARD_INDUSTRIES = [
+  { code: '1', name: 'LPG', match: ['lpg', 'khí dầu mỏ hóa lỏng', 'gas'] },
+  { code: '2', name: 'Xăng dầu', match: ['xăng dầu', 'dầu mỏ', 'xăng'] },
+  { code: '3', name: 'Phân bón', match: ['phân bón'] },
+  { code: '4', name: 'Thuốc BVTV', match: ['thuốc bvtv', 'bảo vệ thực vật'] },
+  { code: '5', name: 'Vật tư nông nghiệp', match: ['vật tư nông nghiệp'] },
+  { code: '8', name: 'Thực phẩm Công Thương', match: ['thực phẩm công thương', 'thực phẩm công thương quản lý'] },
+  { code: '6.1', name: 'Rượu', match: ['rượu'] },
+  { code: '6.2', name: 'Bia, nước giải khát.', match: ['bia, nước giải khát', 'bia, nướt giải khát', 'bia', 'nước giải khát'] },
+  { code: '7', name: 'Thuốc lá', match: ['thuốc lá'] },
+  { code: '8.1', name: 'Sữa', match: ['sữa'] },
+  { code: '8.2', name: 'Dầu thực vật', match: ['dầu thực vật'] },
+  { code: '8.3', name: 'Bột, tinh bột', match: ['bột, tinh bột', 'bột'] },
+  { code: '8.4', name: 'Bánh, mứt, kẹo', match: ['bánh, mứt, kẹo'] },
+  { code: '', name: 'Sản xuất bánh kẹo', match: ['sản xuất bánh kẹo'] },
+  { code: '', name: 'Sản xuất bánh phở, bún', match: ['sản xuất bánh phở, bún', 'bánh phở, bún'] },
+  { code: '9', name: 'Tân dược', match: ['tân dược', 'thuốc tây', 'dược phẩm'] },
+  { code: '10', name: 'Đông y', match: ['đông y', 'thuốc bắc', 'thuốc nam'] },
+  { code: '11', name: 'Thuốc thú y gia súc', match: ['thuốc thú y gia súc'] },
+  { code: '12', name: 'Thức ăn gia súc, gia cầm', match: ['thức ăn gia súc, gia cầm'] },
+  { code: '13', name: 'Thuốc thú y thủy sản', match: ['thuốc thú y thủy sản'] },
+  { code: '14', name: 'Thức ăn thủy sản', match: ['thức ăn thủy sản'] },
+  { code: '15', name: 'Mỹ phẩm', match: ['mỹ phẩm', 'mỹ phẫm'] },
+  { code: '16', name: 'Đồng hồ', match: ['đồng hồ'] },
+  { code: '17', name: 'Mắt kính', match: ['mắt kính'] },
+  { code: '18', name: 'Quần áo', match: ['quần áo', 'may mặc'] },
+  { code: '19', name: 'Điện thoại', match: ['điện thoại'] },
+  { code: '20', name: 'Điện gia dụng', match: ['điện gia dụng'] },
+  { code: '21', name: 'Vật liệu xây dựng', match: ['vật liệu xây dựng'] },
+  { code: '22', name: 'Dịch vụ lưu trú (Khách sạn)', match: ['khách sạn'] },
+  { code: '23', name: 'Dịch vụ lưu trú (Nhà trọ)', match: ['nhà trọ', 'nhà nghỉ'] },
+  { code: '24', name: 'Dịch vụ ăn uống', match: ['ăn uống', 'nhà hàng', 'quán ăn'] },
+  { code: '25', name: 'Vật tư đồ sắt', match: ['vật tư đồ sắt', 'đồ sắt'] },
+  { code: '26', name: 'Điện máy', match: ['điện máy'] },
+  { code: '27', name: 'Trang trí nội thất', match: ['trang trí nội thất', 'nội thất'] },
+  { code: '28', name: 'Phụ tùng ô tô', match: ['phụ tùng oto', 'phụ tùng ô tô'] },
+  { code: '29', name: 'Phụ tùng xe máy', match: ['phụ tùng honda', 'phụ tùng xe máy', 'phụ tùng mô tô'] },
+  { code: '30', name: 'Xe máy', match: ['xe máy', 'xe mô tô'] },
+  { code: '31', name: 'Xe ô tô', match: ['xe oto', 'xe ô tô'] },
+  { code: '32', name: 'Vàng, bạc', match: ['vàng, bạc', 'vàng bạc', 'vàng'] },
+  { code: '33', name: 'Vi tính', match: ['vi tính', 'máy tính'] },
+];
+
+export function buildIndustrySummary(facilities: Facility[]): IndustryRow[] {
+  const result: IndustryRow[] = [];
+
+  // 1. Tổ chức
+  const toChucRow: IndustryRow = { row: 7, code: '', name: 'Tổ chức', isCategoryHeader: true, teams: {}, total: 0 };
+  // 2. Cá nhân
+  const caNhanRow: IndustryRow = { row: 8, code: '', name: 'Cá nhân', isCategoryHeader: true, teams: {}, total: 0 };
+  // 3. TCCN (Tổng cơ sở)
+  const tccnRow: IndustryRow = { row: 9, code: '', name: 'TCCN', isCategoryHeader: true, teams: {}, total: 0 };
+
+  TEAM_LIST.forEach(t => {
+    toChucRow.teams[t] = 0;
+    caNhanRow.teams[t] = 0;
+    tccnRow.teams[t] = 0;
+  });
+
+  facilities.forEach(f => {
+    const t = f.team;
+    if (f.facilityType === 'Tổ chức') {
+      toChucRow.teams[t] = (toChucRow.teams[t] || 0) + 1;
+      toChucRow.total++;
+    } else {
+      caNhanRow.teams[t] = (caNhanRow.teams[t] || 0) + 1;
+      caNhanRow.total++;
+    }
+    tccnRow.teams[t] = (tccnRow.teams[t] || 0) + 1;
+    tccnRow.total++;
+  });
+
+  result.push(toChucRow);
+  result.push(caNhanRow);
+  result.push(tccnRow);
+
+  // 4. Các ngành nghề
+  STANDARD_INDUSTRIES.forEach((ind, idx) => {
+    const rowObj: IndustryRow = {
+      row: 10 + idx,
+      code: ind.code,
+      name: ind.name,
+      isCategoryHeader: false,
+      teams: {},
+      total: 0
+    };
+
+    TEAM_LIST.forEach(t => { rowObj.teams[t] = 0; });
+
+    facilities.forEach(f => {
+      const hasInd = (f.industries || []).some(item => {
+        const iLower = item.toLowerCase();
+        return ind.match.some(m => iLower.includes(m)) || iLower.includes(ind.name.toLowerCase());
+      });
+
+      if (hasInd) {
+        rowObj.teams[f.team] = (rowObj.teams[f.team] || 0) + 1;
+        rowObj.total++;
+      }
+    });
+
+    result.push(rowObj);
+  });
+
+  return result;
+}
+
 export function removeVietnameseAccents(str: string): string {
   if (!str) return '';
   return str
