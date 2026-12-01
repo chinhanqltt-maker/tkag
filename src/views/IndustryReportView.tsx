@@ -103,6 +103,30 @@ export const IndustryReportView: React.FC<IndustryReportViewProps> = ({
 
   const isTotalAll = !selectedIndustry || selectedIndustry.name === 'TCCN';
 
+  const handleSelectGroup = (groupId: string) => {
+    setSelectedGroup(groupId);
+    if (groupId === 'ALL') {
+      setSelectedIndustryName('ALL');
+      return;
+    }
+    const group = CATEGORY_GROUPS.find(g => g.id === groupId);
+    if (group && group.match) {
+      const matchingIndustries = industrySummary.filter(item => {
+        if (item.isCategoryHeader) return false;
+        const itemLower = item.name.toLowerCase();
+        return group.match!.some(keyword => itemLower.includes(keyword));
+      });
+      if (matchingIndustries.length > 0) {
+        const currentStillMatches = matchingIndustries.some(i => i.name === selectedIndustryName);
+        if (!currentStillMatches) {
+          // Pick the top industry in that group so the chart updates immediately
+          const topInGroup = [...matchingIndustries].sort((a, b) => b.total - a.total)[0];
+          setSelectedIndustryName(topInGroup.name);
+        }
+      }
+    }
+  };
+
   return (
     <div className="space-y-6 pb-12">
       {/* Top Banner & Actions */}
@@ -185,7 +209,7 @@ export const IndustryReportView: React.FC<IndustryReportViewProps> = ({
 
           <div className="h-56 w-full">
             <ResponsiveContainer width="100%" height="100%">
-              <BarChart data={chartData} margin={{ top: 5, right: 10, left: -20, bottom: 5 }}>
+              <BarChart key={selectedIndustry.name} data={chartData} margin={{ top: 5, right: 10, left: -20, bottom: 5 }}>
                 <CartesianGrid strokeDasharray="3 3" opacity={0.15} />
                 <XAxis dataKey="team" tick={{ fontSize: 11 }} />
                 <YAxis tick={{ fontSize: 11 }} />
@@ -219,7 +243,7 @@ export const IndustryReportView: React.FC<IndustryReportViewProps> = ({
           {CATEGORY_GROUPS.map(g => (
             <button
               key={g.id}
-              onClick={() => setSelectedGroup(g.id)}
+              onClick={() => handleSelectGroup(g.id)}
               className={`whitespace-nowrap px-3 py-1.5 text-xs font-semibold rounded-lg transition-colors ${
                 selectedGroup === g.id
                   ? 'bg-blue-600 text-white shadow-xs'
