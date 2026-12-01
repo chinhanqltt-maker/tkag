@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Facility, IndustryRow, WeeklyRow } from '../types';
 import { TEAM_LIST } from '../services/dataAggregator';
+import { useAdminAuth } from '../contexts/AdminAuthContext';
 import {
   exportIndustryMatrixToExcel,
   exportWeeklyProgressToExcel,
@@ -27,6 +28,7 @@ export const ExportView: React.FC<ExportViewProps> = ({
   industrySummary,
   weeklySummary
 }) => {
+  const { adminPassword } = useAdminAuth();
   const [printType, setPrintType] = useState<'INDUSTRY' | 'WEEKLY' | 'FACILITY_SUMMARY'>('INDUSTRY');
 
   const handlePrint = () => {
@@ -123,7 +125,7 @@ export const ExportView: React.FC<ExportViewProps> = ({
             </p>
           </div>
           <button
-            onClick={() => exportFacilitiesToExcel(facilities)}
+            onClick={() => exportFacilitiesToExcel(facilities, undefined, adminPassword)}
             className="w-full inline-flex items-center justify-center gap-2 px-3.5 py-2 text-xs font-bold rounded-lg bg-purple-50 text-purple-700 dark:bg-purple-900/40 dark:text-purple-300 hover:bg-purple-100 transition-colors"
           >
             <Download className="h-4 w-4" />

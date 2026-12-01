@@ -1,5 +1,13 @@
-const XLSX = require('xlsx');
-const fs = require('fs');
+import XLSX from 'xlsx';
+import fs from 'fs';
+import { encryptCccd, hashCccd, verifyAdminPassword } from './src/utils/cccdCrypto.ts';
+
+const ADMIN_KEY = process.env.CCCD_ADMIN_KEY || process.argv[2];
+if (!ADMIN_KEY || !verifyAdminPassword(ADMIN_KEY)) {
+  console.error('LỖI: Cần cung cấp đúng mật khẩu quản trị để mã hóa CCCD!');
+  console.error('Cách chạy: node extract_data.js <mat_khau_quan_tri>');
+  process.exit(1);
+}
 
 console.log('Loading data.xlsx...');
 const wb = XLSX.readFile('data.xlsx');
@@ -162,6 +170,10 @@ teamSheets.forEach(({ sheet, team }) => {
       });
     }
 
+    const rawCccd = colCccd >= 0 ? String(row[colCccd] || '').trim() : '';
+    const encryptedCccd = rawCccd ? encryptCccd(rawCccd, ADMIN_KEY) : '';
+    const cccdHash = rawCccd ? hashCccd(rawCccd) : '';
+
     allFacilities.push({
       id: idCounter++,
       stt: row[0] || (countForTeam + 1),
@@ -172,7 +184,8 @@ teamSheets.forEach(({ sheet, team }) => {
       representative,
       position: colPosition >= 0 ? String(row[colPosition] || '').trim() : '',
       birthDate: colBirth >= 0 ? String(row[colBirth] || '').trim() : '',
-      cccd: colCccd >= 0 ? String(row[colCccd] || '').trim() : '',
+      cccd: encryptedCccd,
+      cccdHash,
       cccdDate: row[8] ? String(row[8]).trim() : '',
       cccdPlace: row[9] ? String(row[9]).trim() : '',
       phone: colPhone >= 0 ? String(row[colPhone] || '').trim() : '',

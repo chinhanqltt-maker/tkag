@@ -1,4 +1,5 @@
 import { Facility, FilterState, TeamStats, OfficerStats, DuplicateGroup, IndustryRow } from '../types';
+import { decryptCccd, hashCccd } from '../utils/cccdCrypto';
 
 export const TEAM_LIST = [
   'Đội 2', 'Đội 3', 'Đội 4', 'Đội 5', 'Đội 6',
@@ -122,9 +123,17 @@ export function removeVietnameseAccents(str: string): string {
     .toLowerCase();
 }
 
-export function filterFacilities(facilities: Facility[], filter: FilterState): Facility[] {
+export function filterFacilities(
+  facilities: Facility[],
+  filter: FilterState,
+  adminPassword: string | null = null
+): Facility[] {
   const searchLower = filter.search.trim().toLowerCase();
   const searchTokens = searchLower ? searchLower.split(/\s+/).filter(Boolean) : [];
+  const tokenHashes = searchTokens.map(t => {
+    const cleanDigits = t.replace(/\D/g, '');
+    return cleanDigits.length >= 8 ? hashCccd(cleanDigits) : '';
+  });
 
   return facilities.filter(item => {
     // 1. Team filter
@@ -177,12 +186,13 @@ export function filterFacilities(facilities: Facility[], filter: FilterState): F
 
     // 9. Smart Multi-token & Unaccented Search
     if (searchTokens.length > 0) {
+      const decryptedCccd = adminPassword ? decryptCccd(item.cccd, adminPassword) : '';
       const rawText = [
         item.registeredName || '',
         item.signboardName || '',
         item.representative || '',
         item.mst || '',
-        item.cccd || '',
+        decryptedCccd,
         item.phone || '',
         item.fullAddress || '',
         item.ward || '',
@@ -196,9 +206,10 @@ export function filterFacilities(facilities: Facility[], filter: FilterState): F
 
       const normalizedText = removeVietnameseAccents(rawText);
 
-      const allTokensMatch = searchTokens.every(token => {
+      const allTokensMatch = searchTokens.every((token, idx) => {
         const tokenNormalized = removeVietnameseAccents(token);
-        return rawText.includes(token) || normalizedText.includes(tokenNormalized);
+        const hashMatch = Boolean(tokenHashes[idx] && item.cccdHash && item.cccdHash === tokenHashes[idx]);
+        return hashMatch || rawText.includes(token) || normalizedText.includes(tokenNormalized);
       });
 
       if (!allTokensMatch) return false;
@@ -411,9 +422,10 @@ export function findDuplicates(facilities: Facility[]): DuplicateGroup[] {
       mstMap[f.mst] = mstMap[f.mst] || [];
       mstMap[f.mst].push(f);
     }
-    if (f.cccd && f.cccd.length > 7) {
-      cccdMap[f.cccd] = cccdMap[f.cccd] || [];
-      cccdMap[f.cccd].push(f);
+    const cccdKey = f.cccdHash || (f.cccd && !f.cccd.startsWith('ENC') && f.cccd.length > 7 ? hashCccd(f.cccd) : '');
+    if (f.cccd && cccdKey) {
+      cccdMap[cccdKey] = cccdMap[cccdKey] || [];
+      cccdMap[cccdKey].push(f);
     }
     if (f.phone && f.phone.length >= 9) {
       const cleanPhone = f.phone.replace(/\D/g, '');

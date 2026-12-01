@@ -5,6 +5,7 @@ import { FilterState, Facility } from './types';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { AuthGate, logoutUser, isUserAuthenticated } from './components/AuthGate';
+import { AdminAuthProvider, useAdminAuth } from './contexts/AdminAuthContext';
 import { PwaInstallPrompt } from './components/PwaInstallPrompt';
 import { SyncModal } from './components/SyncModal';
 import { DuplicateModal } from './components/DuplicateModal';
@@ -17,7 +18,8 @@ import { FacilityListView } from './views/FacilityListView';
 import { OfficerReportView } from './views/OfficerReportView';
 import { ExportView } from './views/ExportView';
 
-export function App() {
+function AppContent() {
+  const { lockAdmin } = useAdminAuth();
   const [store, setStore] = useState<AppDataStore>(() => loadInitialData());
   const [activeTab, setActiveTab] = useState<string>(() => {
     const params = new URLSearchParams(window.location.search);
@@ -32,6 +34,7 @@ export function App() {
 
   const handleLogout = () => {
     if (window.confirm('Bạn có chắc muốn khoá hệ thống / đăng xuất?')) {
+      lockAdmin();
       logoutUser();
       setIsAuthenticated(false);
     }
@@ -175,5 +178,13 @@ export function App() {
           onClose={() => setInspectingFacility(null)}
         />
       </div>
+  );
+}
+
+export function App() {
+  return (
+    <AdminAuthProvider>
+      <AppContent />
+    </AdminAuthProvider>
   );
 }

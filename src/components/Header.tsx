@@ -15,10 +15,13 @@ import {
   Search,
   Smartphone,
   Sparkles,
-  Lock
+  Lock,
+  Unlock,
+  KeyRound
 } from 'lucide-react';
 import { parseUploadedExcel } from '../services/dataLoader';
 import { AppDataStore } from '../services/dataLoader';
+import { useAdminAuth } from '../contexts/AdminAuthContext';
 
 interface HeaderProps {
   activeTab: string;
@@ -48,6 +51,7 @@ export const Header: React.FC<HeaderProps> = ({
   onLogout
 }) => {
   const fileInputRef = useRef<HTMLInputElement>(null);
+  const { isAdminUnlocked, openAdminPrompt, lockAdmin } = useAdminAuth();
 
   const handleFileUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const files = e.target.files;
@@ -144,6 +148,27 @@ export const Header: React.FC<HeaderProps> = ({
             >
               {isDarkMode ? <Sun className="h-3.5 w-3.5 text-amber-300" /> : <Moon className="h-3.5 w-3.5 text-blue-200" />}
             </button>
+
+            {/* Admin CCCD Unlock / Lock Button */}
+            {isAdminUnlocked ? (
+              <button
+                onClick={lockAdmin}
+                className="inline-flex items-center gap-1 rounded-lg bg-emerald-600/90 hover:bg-emerald-500 border border-emerald-400/50 px-2 sm:px-2.5 py-1 text-[11px] font-semibold text-white transition-colors cursor-pointer"
+                title="Quyền quản trị đang mở khóa xem CCCD — Nhấp để khóa lại"
+              >
+                <Unlock className="h-3 w-3" />
+                <span className="hidden sm:inline">Khóa CCCD</span>
+              </button>
+            ) : (
+              <button
+                onClick={() => openAdminPrompt()}
+                className="inline-flex items-center gap-1 rounded-lg bg-amber-500/20 hover:bg-amber-500/35 border border-amber-400/40 px-2 sm:px-2.5 py-1 text-[11px] font-semibold text-amber-200 transition-colors cursor-pointer"
+                title="Nhập mật khẩu quản trị để xem số CCCD/CMND"
+              >
+                <KeyRound className="h-3 w-3 text-amber-300" />
+                <span className="hidden sm:inline">Mở CCCD</span>
+              </button>
+            )}
 
             {/* Lock / Logout Button */}
             {onLogout && (

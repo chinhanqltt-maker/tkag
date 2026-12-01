@@ -4,9 +4,10 @@ import industrySummaryData from '../data/industrySummary.json';
 import weeklySummaryData from '../data/weeklySummary.json';
 import facilitiesAllData from '../data/facilitiesAll.json';
 import { buildIndustrySummary, STANDARD_INDUSTRIES } from './dataAggregator';
+import { hashCccd, obfuscateLocalCccd, encryptCccd, verifyAdminPassword } from '../utils/cccdCrypto';
 
 const SPREADSHEET_ID = '1p9hd2pd_X85W76bLyj6iNifzTTQ7OXCV8bHAwCKbSEs';
-const STORAGE_KEY = 'TKAG_QLTT_DATA_V3';
+const STORAGE_KEY = 'TKAG_QLTT_DATA_V4';
 
 export interface AppDataStore {
   facilities: Facility[];
@@ -261,6 +262,15 @@ export function parseWorkbookArrayBuffer(
           });
         }
 
+        const rawCccd = colCccd >= 0 ? String(row[colCccd] || '').trim() : '';
+        let adminPwd: string | null = null;
+        try {
+          const saved = sessionStorage.getItem('QLTT_AG_ADMIN_CCCD_SESSION_V1');
+          if (saved && verifyAdminPassword(saved)) adminPwd = saved;
+        } catch {}
+        const protectedCccd = rawCccd ? (adminPwd ? encryptCccd(rawCccd, adminPwd) : obfuscateLocalCccd(rawCccd)) : '';
+        const cccdHash = rawCccd ? hashCccd(rawCccd) : '';
+
         facilities.push({
           id: idCounter++,
           stt: row[0] || (countForTeam + 1),
@@ -271,7 +281,8 @@ export function parseWorkbookArrayBuffer(
           representative,
           position: colPosition >= 0 ? String(row[colPosition] || '').trim() : '',
           birthDate: colBirth >= 0 ? String(row[colBirth] || '').trim() : '',
-          cccd: colCccd >= 0 ? String(row[colCccd] || '').trim() : '',
+          cccd: protectedCccd,
+          cccdHash,
           cccdDate: row[8] ? String(row[8]).trim() : '',
           cccdPlace: row[9] ? String(row[9]).trim() : '',
           phone: colPhone >= 0 ? String(row[colPhone] || '').trim() : '',

@@ -9,6 +9,7 @@ export interface Facility {
   position: string;
   birthDate: string;
   cccd: string;
+  cccdHash?: string;
   cccdDate: string;
   cccdPlace: string;
   phone: string;

@@ -1,6 +1,7 @@
 import * as XLSX from 'xlsx';
 import { Facility, IndustryRow, WeeklyRow } from '../types';
 import { maskCccd } from '../utils/cccdMask';
+import { decryptCccd } from '../utils/cccdCrypto';
 import { TEAM_LIST } from './dataAggregator';
 
 export function exportIndustryMatrixToExcel(data: IndustryRow[], filename = 'Bao_Cao_Nganh_Nghe_QLTT_An_Giang.xlsx') {
@@ -85,32 +86,43 @@ export function exportWeeklyProgressToExcel(data: WeeklyRow[], filename = 'Bao_C
   XLSX.writeFile(wb, filename);
 }
 
-export function exportFacilitiesToExcel(facilities: Facility[], filename = 'Danh_Sach_Co_So_QLTT_An_Giang.xlsx') {
-  const exportRows = facilities.map((f, idx) => ({
-    'STT': idx + 1,
-    'Đội QLTT': f.team,
-    'Loại hình': f.facilityType,
-    'Tên cơ sở / Hộ KD / Doanh nghiệp': f.registeredName,
-    'Tên bảng hiệu': f.signboardName || '',
-    'Người đại diện': f.representative || '',
-    'Chức vụ': f.position || '',
-    'CCCD/CMND (Đã mã hóa)': maskCccd(f.cccd),
-    'Điện thoại': f.phone || '',
-    'Mã số thuế': f.mst || '',
-    'Số GCN ĐKKD': f.bLicenseNo || '',
-    'Ngày cấp ĐKKD': f.bLicenseDate || '',
-    'Nơi cấp ĐKKD': f.bLicensePlace || '',
-    'Địa chỉ đầy đủ': f.fullAddress || '',
-    'Phường/Xã': f.ward || '',
-    'Ấp/Đường': f.hamlet || f.streetNo || '',
-    'Ngành nghề kinh doanh': f.industries.join(', '),
-    'Tuần thống kê': f.surveyWeek ? `Tuần ${f.surveyWeek}` : '',
-    'Loại thống kê': f.surveyType || '',
-    'Cán bộ quản lý': f.officerArea || '',
-    'Cán bộ nhập liệu': f.officerInput || '',
-    'Tình trạng': f.status || 'Đang hoạt động',
-    'Ghi chú': f.note || ''
-  }));
+export function exportFacilitiesToExcel(
+  facilities: Facility[],
+  filename = 'Danh_Sach_Co_So_QLTT_An_Giang.xlsx',
+  adminPassword: string | null = null
+) {
+  const exportRows = facilities.map((f, idx) => {
+    const decryptedCccd = adminPassword ? decryptCccd(f.cccd, adminPassword) : '';
+    const cccdCell = !f.cccd
+      ? ''
+      : decryptedCccd || `${maskCccd(f.cccd)} (Đã mã hóa)`;
+
+    return {
+      'STT': idx + 1,
+      'Đội QLTT': f.team,
+      'Loại hình': f.facilityType,
+      'Tên cơ sở / Hộ KD / Doanh nghiệp': f.registeredName,
+      'Tên bảng hiệu': f.signboardName || '',
+      'Người đại diện': f.representative || '',
+      'Chức vụ': f.position || '',
+      'CCCD/CMND (Đã mã hóa)': cccdCell,
+      'Điện thoại': f.phone || '',
+      'Mã số thuế': f.mst || '',
+      'Số GCN ĐKKD': f.bLicenseNo || '',
+      'Ngày cấp ĐKKD': f.bLicenseDate || '',
+      'Nơi cấp ĐKKD': f.bLicensePlace || '',
+      'Địa chỉ đầy đủ': f.fullAddress || '',
+      'Phường/Xã': f.ward || '',
+      'Ấp/Đường': f.hamlet || f.streetNo || '',
+      'Ngành nghề kinh doanh': f.industries.join(', '),
+      'Tuần thống kê': f.surveyWeek ? `Tuần ${f.surveyWeek}` : '',
+      'Loại thống kê': f.surveyType || '',
+      'Cán bộ quản lý': f.officerArea || '',
+      'Cán bộ nhập liệu': f.officerInput || '',
+      'Tình trạng': f.status || 'Đang hoạt động',
+      'Ghi chú': f.note || ''
+    };
+  });
 
   const wb = XLSX.utils.book_new();
   const ws = XLSX.utils.json_to_sheet(exportRows);

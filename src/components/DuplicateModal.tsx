@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { DuplicateGroup, Facility } from '../types';
-import { maskCccd } from '../utils/cccdMask';
+import { MaskedCccd } from '../utils/cccdMask';
 import { X, AlertTriangle, Building2, User, ChevronRight } from 'lucide-react';
 
 interface DuplicateModalProps {
@@ -78,8 +78,13 @@ export const DuplicateModal: React.FC<DuplicateModalProps> = ({
               >
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-2">
-                    <span className="px-2 py-0.5 rounded text-xs font-bold bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-300 font-mono">
-                      Trùng {group.type}: {group.type === 'CCCD' ? maskCccd(group.key) : group.key}
+                    <span className="px-2 py-0.5 rounded text-xs font-bold bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-300 font-mono inline-flex items-center gap-1.5">
+                      <span>Trùng {group.type}:</span>
+                      {group.type === 'CCCD' ? (
+                        <MaskedCccd cccd={group.facilities[0]?.cccd || group.key} />
+                      ) : (
+                        <span>{group.key}</span>
+                      )}
                     </span>
                     <span className="text-xs text-slate-500">
                       ({group.facilities.length} cơ sở liên quan)

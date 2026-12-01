@@ -4,6 +4,8 @@ import { TEAM_LIST } from '../services/dataAggregator';
 import { CccdQrScanner, ParsedCccdData } from '../components/CccdQrScanner';
 import { FacilityModal } from '../components/FacilityModal';
 import { MaskedCccd, maskCccd } from '../utils/cccdMask';
+import { decryptCccd, hashCccd } from '../utils/cccdCrypto';
+import { useAdminAuth } from '../contexts/AdminAuthContext';
 import {
   Search,
   Camera,
@@ -34,6 +36,7 @@ type SearchMode = 'SMART' | 'CCCD' | 'NAME' | 'FACILITY' | 'ADDRESS';
 const RECENT_SEARCHES_KEY = 'TKAG_RECENT_SEARCHES_V1';
 
 export const QuickSearchView: React.FC<QuickSearchViewProps> = ({ facilities }) => {
+  const { isAdminUnlocked, adminPassword } = useAdminAuth();
   const [query, setQuery] = useState('');
   const [searchMode, setSearchMode] = useState<SearchMode>('SMART');
   const [selectedTeam, setSelectedTeam] = useState('ALL');
@@ -43,7 +46,7 @@ export const QuickSearchView: React.FC<QuickSearchViewProps> = ({ facilities }) 
   const [recentSearches, setRecentSearches] = useState<string[]>(() => {
     try {
       const saved = localStorage.getItem(RECENT_SEARCHES_KEY);
-      return saved ? JSON.parse(saved) : ['089096022308', 'Nguyễn Hữu Thành', 'Xăng dầu', 'Phân bón'];
+      return saved ? JSON.parse(saved) : ['Cửa hàng xăng dầu', 'Nguyễn Hữu Thành', 'Xăng dầu', 'Phân bón'];
     } catch {
       return [];
     }
@@ -74,11 +77,17 @@ export const QuickSearchView: React.FC<QuickSearchViewProps> = ({ facilities }) 
   };
 
   const handleCopySummary = (f: Facility) => {
+    const cccdDisplay = !f.cccd
+      ? '---'
+      : isAdminUnlocked && adminPassword
+      ? decryptCccd(f.cccd, adminPassword) || `${maskCccd(f.cccd)} (Đã mã hóa)`
+      : `${maskCccd(f.cccd)} (Đã mã hóa)`;
+
     const text = `🏛️ CHI CỤC QLTT AN GIANG - THÔNG TIN CƠ SỞ:\n` +
       `• Tên cơ sở: ${f.registeredName}\n` +
       `• Bảng hiệu: ${f.signboardName || '---'}\n` +
       `• Đại diện: ${f.representative || '---'} (${f.position || 'Chủ HKD'})\n` +
-      `• CCCD/CMND: ${maskCccd(f.cccd) || '---'}\n` +
+      `• CCCD/CMND: ${cccdDisplay}\n` +
       `• MST: ${f.mst || '---'}\n` +
       `• SĐT: ${f.phone || '---'}\n` +
       `• Địa chỉ: ${f.fullAddress || '---'}\n` +
@@ -96,14 +105,21 @@ export const QuickSearchView: React.FC<QuickSearchViewProps> = ({ facilities }) 
   const results = useMemo(() => {
     const q = query.trim().toLowerCase();
     if (!q) return [];
+    const cleanQDigits = q.replace(/\D/g, '');
+    const queryCccdHash = cleanQDigits.length >= 8 ? hashCccd(cleanQDigits) : '';
 
     return facilities.filter(f => {
       if (selectedTeam !== 'ALL' && f.team !== selectedTeam) return false;
 
       if (searchMode === 'CCCD') {
-        const cleanQ = q.replace(/\D/g, '');
-        const cleanCccd = (f.cccd || '').replace(/\D/g, '');
-        return cleanCccd.includes(cleanQ) || (f.mst && f.mst.includes(cleanQ));
+        if (isAdminUnlocked && adminPassword) {
+          const plainCccd = decryptCccd(f.cccd, adminPassword).replace(/\D/g, '');
+          return (cleanQDigits && plainCccd.includes(cleanQDigits)) || (f.mst && f.mst.includes(cleanQDigits));
+        }
+        return Boolean(
+          (queryCccdHash && f.cccdHash && f.cccdHash === queryCccdHash) ||
+          (cleanQDigits && f.mst && f.mst.includes(cleanQDigits))
+        );
       }
 
       if (searchMode === 'NAME') {
@@ -126,8 +142,10 @@ export const QuickSearchView: React.FC<QuickSearchViewProps> = ({ facilities }) 
       }
 
       // SMART ALL-IN-ONE
+      const decryptedCccd = isAdminUnlocked && adminPassword ? decryptCccd(f.cccd, adminPassword).toLowerCase() : '';
       return (
-        (f.cccd && f.cccd.toLowerCase().includes(q)) ||
+        (decryptedCccd && decryptedCccd.includes(q)) ||
+        Boolean(queryCccdHash && f.cccdHash && f.cccdHash === queryCccdHash) ||
         (f.representative && f.representative.toLowerCase().includes(q)) ||
         (f.registeredName && f.registeredName.toLowerCase().includes(q)) ||
         (f.signboardName && f.signboardName.toLowerCase().includes(q)) ||
@@ -138,7 +156,7 @@ export const QuickSearchView: React.FC<QuickSearchViewProps> = ({ facilities }) 
         (f.ward && f.ward.toLowerCase().includes(q))
       );
     });
-  }, [facilities, query, searchMode, selectedTeam]);
+  }, [facilities, query, searchMode, selectedTeam, isAdminUnlocked, adminPassword]);
 
   return (
     <div className="space-y-4 max-w-4xl mx-auto pb-16">

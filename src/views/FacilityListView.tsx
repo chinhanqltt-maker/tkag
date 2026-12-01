@@ -10,6 +10,7 @@ import { exportFacilitiesToExcel } from '../services/excelExporter';
 import { FacilityModal } from '../components/FacilityModal';
 import { SearchableSelect } from '../components/SearchableSelect';
 import { MaskedCccd } from '../utils/cccdMask';
+import { useAdminAuth } from '../contexts/AdminAuthContext';
 import {
   Building2,
   User,
@@ -59,6 +60,7 @@ export const FacilityListView: React.FC<FacilityListViewProps> = ({
   initialFilter,
   onClearInitialFilter
 }) => {
+  const { adminPassword } = useAdminAuth();
   const [filter, setFilter] = useState<FilterState>({
     ...DEFAULT_FILTER,
     ...initialFilter
@@ -73,8 +75,8 @@ export const FacilityListView: React.FC<FacilityListViewProps> = ({
 
   // Filter facilities
   const filteredData = useMemo(() => {
-    return filterFacilities(facilities, filter);
-  }, [facilities, filter]);
+    return filterFacilities(facilities, filter, adminPassword);
+  }, [facilities, filter, adminPassword]);
 
   // Pagination calculation
   const totalPages = Math.ceil(filteredData.length / pageSize) || 1;
@@ -113,7 +115,7 @@ export const FacilityListView: React.FC<FacilityListViewProps> = ({
 
         <div className="flex items-center gap-2">
           <button
-            onClick={() => exportFacilitiesToExcel(filteredData)}
+            onClick={() => exportFacilitiesToExcel(filteredData, undefined, adminPassword)}
             className="inline-flex items-center gap-2 px-3.5 py-2 text-xs font-bold rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm transition-all"
           >
             <Download className="h-4 w-4" />
