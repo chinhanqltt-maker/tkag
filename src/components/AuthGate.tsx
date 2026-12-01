@@ -1,9 +1,10 @@
 import React, { useState } from 'react';
 import { Lock, Eye, EyeOff, ShieldCheck, ArrowRight, KeyRound, AlertCircle, Clock } from 'lucide-react';
+import { sha256Hex } from '../utils/cccdCrypto';
 
 const AUTH_STORAGE_KEY = 'QLTT_AG_AUTH_SESSION_V3';
 const LEGACY_AUTH_KEY = 'QLTT_AG_AUTH_SESSION_V2';
-const CORRECT_PASSWORD = 'qlttag';
+const ACCESS_PASSWORD_HASH = '25f13fecfd571377d6e48e1ff2301beac874f3a0f30c74bbc32135652edf576e';
 export const SESSION_DURATION_MS = 15 * 60 * 1000; // 15 phút
 
 function clearLegacyAuth() {
@@ -68,7 +69,7 @@ export const AuthGate: React.FC<AuthGateProps> = ({ onAuthenticated, sessionExpi
     e.preventDefault();
     const cleanInput = passwordInput.trim().toLowerCase();
 
-    if (cleanInput === CORRECT_PASSWORD) {
+    if (sha256Hex(`TKAG_ACCESS_AUTH_V1:${cleanInput}`) === ACCESS_PASSWORD_HASH) {
       setErrorMsg('');
       const payload = JSON.stringify({
         authenticated: true,
