@@ -1,16 +1,13 @@
-import React, { useState } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import { IndustryRow } from '../types';
 import { TEAM_LIST } from '../services/dataAggregator';
 import { exportIndustryMatrixToExcel } from '../services/excelExporter';
+import { SearchableSelect } from '../components/SearchableSelect';
 import {
-  FileSpreadsheet,
   Download,
   Search,
-  Filter,
-  BarChart3,
-  Building2,
   ChevronRight,
-  Sparkles
+  BarChart3
 } from 'lucide-react';
 import {
   BarChart,
@@ -33,7 +30,7 @@ const CATEGORY_GROUPS = [
   { id: 'AGRI', label: 'Nông Nghiệp & BVTV', match: ['phân bón', 'bvtv', 'vật tư nông nghiệp', 'thú y', 'thức ăn'] },
   { id: 'FOOD', label: 'Thực Phẩm & Đồ Uống', match: ['thực phẩm', 'rượu', 'bia', 'thuốc lá', 'sữa', 'dầu thực vật', 'bánh', 'bột', 'bún'] },
   { id: 'MED', label: 'Y Dược & Mỹ Phẩm', match: ['tân dược', 'đông y', 'mỹ phẫm', 'mỹ phẩm'] },
-  { id: 'CONSUMER', label: 'Hàng Tiêu Dùng & Dịch Vụ', match: ['đồng hồ', 'mắt kính', 'quần áo', 'điện thoại', 'điện gia dụng', 'lưu trú', 'ăn uống'] },
+  { id: 'CONSUMER', label: 'Hàng Tiêu Dùng & Dịch Vụ', match: ['đồng hồ', 'mắt kính', 'quần áo', 'điện thoại', 'điện gia dụng', 'lưu trú', 'ăn uống', 'vàng', 'vi tính'] },
   { id: 'AUTO', label: 'Cơ Khí & Phương Tiện', match: ['vật tư đồ sắt', 'vật liệu xây dựng', 'điện máy', 'nội thất', 'phụ tùng', 'xe'] }
 ];
 
@@ -43,15 +40,40 @@ export const IndustryReportView: React.FC<IndustryReportViewProps> = ({
 }) => {
   const [search, setSearch] = useState('');
   const [selectedGroup, setSelectedGroup] = useState('ALL');
-  const [selectedIndustry, setSelectedIndustry] = useState<IndustryRow | null>(
-    industrySummary.find(i => i.name === 'Xăng dầu') || industrySummary[3] || null
+  const [selectedIndustryName, setSelectedIndustryName] = useState<string>('ALL');
+
+  // Keep selected industry synchronized with industrySummary
+  const tccnRow = useMemo(
+    () => industrySummary.find(i => i.name === 'TCCN') || industrySummary[2] || industrySummary[0] || null,
+    [industrySummary]
   );
 
-  // Filter items
-  const filteredRows = industrySummary.filter(item => {
-    if (item.isCategoryHeader) return true; // keep category headers
+  const selectedIndustry = useMemo<IndustryRow | null>(() => {
+    if (selectedIndustryName === 'ALL') return tccnRow;
+    return industrySummary.find(i => i.name === selectedIndustryName) || tccnRow;
+  }, [industrySummary, selectedIndustryName, tccnRow]);
 
-    // Search filter
+  // Reset if selected name disappears after new Excel load
+  useEffect(() => {
+    if (selectedIndustryName !== 'ALL' && !industrySummary.some(i => i.name === selectedIndustryName)) {
+      setSelectedIndustryName('ALL');
+    }
+  }, [industrySummary, selectedIndustryName]);
+
+  // Options for SearchableSelect dropdown
+  const industryOptions = useMemo(() => {
+    return industrySummary
+      .filter(item => item.name !== 'TCCN')
+      .map(item => ({
+        value: item.name,
+        label: `${item.code ? `[${item.code}] ` : ''}${item.name.trim()} (${item.total.toLocaleString('vi-VN')} cơ sở)`
+      }));
+  }, [industrySummary]);
+
+  // Filter items for matrix table
+  const filteredRows = industrySummary.filter(item => {
+    if (item.isCategoryHeader) return true;
+
     if (search.trim()) {
       const q = search.toLowerCase();
       const matchName = item.name.toLowerCase().includes(q);
@@ -59,7 +81,6 @@ export const IndustryReportView: React.FC<IndustryReportViewProps> = ({
       if (!matchName && !matchCode) return false;
     }
 
-    // Category group filter
     if (selectedGroup !== 'ALL') {
       const group = CATEGORY_GROUPS.find(g => g.id === selectedGroup);
       if (group && group.match) {
@@ -79,6 +100,8 @@ export const IndustryReportView: React.FC<IndustryReportViewProps> = ({
         count: selectedIndustry.teams[t] || 0
       }))
     : [];
+
+  const isTotalAll = !selectedIndustry || selectedIndustry.name === 'TCCN';
 
   return (
     <div className="space-y-6 pb-12">
@@ -110,28 +133,54 @@ export const IndustryReportView: React.FC<IndustryReportViewProps> = ({
       {/* Selected Industry Chart Spotlight */}
       {selectedIndustry && (
         <div className="rounded-xl border border-blue-200 dark:border-blue-900/50 bg-gradient-to-r from-blue-50/70 via-indigo-50/40 to-white dark:from-slate-900 dark:to-slate-850 p-5 shadow-sm">
-          <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-4">
-            <div>
-              <div className="flex items-center gap-2">
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-4">
+            <div className="space-y-2 flex-1">
+              <div className="flex flex-wrap items-center gap-2">
                 <span className="text-xs font-extrabold px-2 py-0.5 rounded bg-blue-600 text-white">
-                  {selectedIndustry.code ? `Mã ${selectedIndustry.code}` : 'Chỉ số'}
+                  {selectedIndustry.code ? `Mã ${selectedIndustry.code}` : isTotalAll ? 'Tổng hợp' : 'Phân loại'}
                 </span>
-                <h3 className="text-lg font-extrabold text-slate-900 dark:text-white">
-                  Ngành: {selectedIndustry.name.trim()}
+                <h3 className="text-lg font-extrabold text-slate-900 dark:text-white flex items-center gap-1.5">
+                  <BarChart3 className="h-4 w-4 text-blue-600" />
+                  <span>
+                    {isTotalAll ? 'Tất cả cơ sở kinh doanh (Toàn tỉnh)' : `Ngành: ${selectedIndustry.name.trim()}`}
+                  </span>
                 </h3>
               </div>
-              <p className="text-xs text-slate-500 mt-1">
-                Tổng cộng toàn tỉnh: <span className="font-extrabold text-blue-600 dark:text-blue-400 text-sm">{selectedIndustry.total.toLocaleString('vi-VN')}</span> cơ sở
+              <p className="text-xs text-slate-500">
+                Tổng cộng toàn tỉnh:{' '}
+                <span className="font-extrabold text-blue-600 dark:text-blue-400 text-sm">
+                  {selectedIndustry.total.toLocaleString('vi-VN')}
+                </span>{' '}
+                cơ sở
               </p>
             </div>
 
-            <button
-              onClick={() => onDrillDownIndustry(selectedIndustry.name.trim())}
-              className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-bold rounded-lg bg-blue-600 hover:bg-blue-700 text-white shadow-sm transition-colors self-start lg:self-auto"
-            >
-              <span>Xem danh sách {selectedIndustry.total} cơ sở ngành này</span>
-              <ChevronRight className="h-4 w-4" />
-            </button>
+            {/* Prominent Searchable Industry Selector */}
+            <div className="flex flex-col sm:flex-row sm:items-end gap-3 w-full lg:w-auto">
+              <SearchableSelect
+                label="Chọn ngành nghề xem biểu đồ:"
+                options={industryOptions}
+                value={selectedIndustryName}
+                onChange={val => setSelectedIndustryName(val)}
+                allLabel={`Tất cả ngành nghề (${(tccnRow?.total || 0).toLocaleString('vi-VN')} cơ sở)`}
+                placeholder="Gõ tên ngành (Xăng dầu, LPG, Sữa...)"
+                className="w-full sm:w-72"
+              />
+
+              {selectedIndustry.name !== 'Tổ chức' && selectedIndustry.name !== 'Cá nhân' && (
+                <button
+                  onClick={() => onDrillDownIndustry(isTotalAll ? 'ALL' : selectedIndustry.name.trim())}
+                  className="inline-flex items-center justify-center gap-1.5 px-4 py-2 text-xs font-bold rounded-lg bg-blue-600 hover:bg-blue-700 text-white shadow-sm transition-colors shrink-0 cursor-pointer"
+                >
+                  <span>
+                    {isTotalAll
+                      ? `Xem danh bạ (${selectedIndustry.total.toLocaleString('vi-VN')} cơ sở)`
+                      : `Xem danh sách ${selectedIndustry.total.toLocaleString('vi-VN')} cơ sở`}
+                  </span>
+                  <ChevronRight className="h-4 w-4" />
+                </button>
+              )}
+            </div>
           </div>
 
           <div className="h-56 w-full">
@@ -141,7 +190,7 @@ export const IndustryReportView: React.FC<IndustryReportViewProps> = ({
                 <XAxis dataKey="team" tick={{ fontSize: 11 }} />
                 <YAxis tick={{ fontSize: 11 }} />
                 <Tooltip
-                  formatter={(val: any) => [`${val} cơ sở`, selectedIndustry.name]}
+                  formatter={(val: any) => [`${val} cơ sở`, isTotalAll ? 'Tổng cơ sở' : selectedIndustry.name]}
                   contentStyle={{ backgroundColor: '#1e293b', color: '#fff', borderRadius: '8px', border: 'none' }}
                 />
                 <Bar dataKey="count" fill="#2563eb" radius={[4, 4, 0, 0]} />
@@ -160,7 +209,7 @@ export const IndustryReportView: React.FC<IndustryReportViewProps> = ({
             type="text"
             value={search}
             onChange={e => setSearch(e.target.value)}
-            placeholder="Tìm kiếm ngành nghề..."
+            placeholder="Tìm kiếm ngành nghề trong bảng..."
             className="w-full pl-9 pr-4 py-2 text-xs rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white focus:outline-none focus:border-blue-500"
           />
         </div>
@@ -185,6 +234,10 @@ export const IndustryReportView: React.FC<IndustryReportViewProps> = ({
 
       {/* Matrix Table */}
       <div className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm overflow-hidden">
+        <div className="px-4 py-2 bg-slate-50 dark:bg-slate-800/60 border-b border-slate-200 dark:border-slate-800 text-[11px] text-slate-500 flex items-center justify-between">
+          <span>Nhấp vào một dòng ngành nghề bất kỳ để xem biểu đồ phân bổ theo Đội ở phía trên</span>
+          <span className="font-semibold text-blue-600 dark:text-blue-400">{filteredRows.length} mục</span>
+        </div>
         <div className="overflow-x-auto">
           <table className="w-full text-left text-xs border-collapse">
             <thead>
@@ -210,12 +263,12 @@ export const IndustryReportView: React.FC<IndustryReportViewProps> = ({
                 return (
                   <tr
                     key={idx}
-                    onClick={() => !isHeader && setSelectedIndustry(row)}
+                    onClick={() => setSelectedIndustryName(row.name === 'TCCN' ? 'ALL' : row.name)}
                     className={`transition-colors cursor-pointer ${
-                      isHeader
-                        ? 'bg-slate-50 dark:bg-slate-850 font-bold text-slate-900 dark:text-white'
-                        : isSelected
-                        ? 'bg-blue-50/80 dark:bg-blue-950/40'
+                      isSelected
+                        ? 'bg-blue-50/90 dark:bg-blue-950/50 ring-1 ring-inset ring-blue-300 dark:ring-blue-700'
+                        : isHeader
+                        ? 'bg-slate-50 dark:bg-slate-850 font-bold text-slate-900 dark:text-white hover:bg-slate-100 dark:hover:bg-slate-800'
                         : 'hover:bg-slate-50 dark:hover:bg-slate-800/60'
                     }`}
                   >

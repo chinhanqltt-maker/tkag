@@ -148,7 +148,18 @@ export function filterFacilities(
 
     // 3. Industry filter
     if (filter.industry !== 'ALL') {
-      const matchInd = item.industries.some(ind => ind.toLowerCase().includes(filter.industry.toLowerCase()));
+      const targetLower = filter.industry.toLowerCase();
+      const std = STANDARD_INDUSTRIES.find(
+        s => s.name.toLowerCase() === targetLower || s.match.some(m => m === targetLower)
+      );
+      const matchInd = item.industries.some(ind => {
+        const iLower = ind.toLowerCase();
+        if (iLower.includes(targetLower)) return true;
+        if (std) {
+          return std.match.some(m => iLower.includes(m)) || iLower.includes(std.name.toLowerCase());
+        }
+        return false;
+      });
       if (!matchInd) return false;
     }
 

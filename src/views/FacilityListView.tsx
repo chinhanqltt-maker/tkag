@@ -3,6 +3,7 @@ import { Facility, FilterState } from '../types';
 import {
   filterFacilities,
   TEAM_LIST,
+  STANDARD_INDUSTRIES,
   getDistinctWards,
   getDistinctOfficers
 } from '../services/dataAggregator';
@@ -47,13 +48,7 @@ const DEFAULT_FILTER: FilterState = {
   officer: 'ALL'
 };
 
-const INDUSTRY_LIST = [
-  'LPG', 'Xăng dầu', 'Phân bón', 'Thuốc BVTV', 'Vật tư nông nghiệp',
-  'Thực phẩm công thương', 'Rượu', 'Bia', 'Thuốc lá', 'Sữa',
-  'Dầu thực vật', 'Bánh', 'Tân dược', 'Đông y', 'Thú y', 'Thủy sản',
-  'Mỹ phẫm', 'Đồng hồ', 'Mắt kính', 'Quần áo', 'Điện thoại', 'Điện gia dụng',
-  'Vật liệu xây dựng', 'Lưu trú', 'Ăn uống', 'Vật tư đồ sắt', 'Điện máy', 'Xe máy', 'Xe ôtô'
-];
+const INDUSTRY_LIST = STANDARD_INDUSTRIES.map(s => s.name);
 
 export const FacilityListView: React.FC<FacilityListViewProps> = ({
   facilities,
