@@ -19,6 +19,11 @@ export interface AppDataStore {
 }
 
 export function loadInitialData(): AppDataStore {
+  try {
+    localStorage.removeItem('TKAG_QLTT_DATA_V1');
+    localStorage.removeItem('TKAG_QLTT_DATA_V2');
+    localStorage.removeItem('TKAG_QLTT_DATA_V3');
+  } catch {}
   const cached = localStorage.getItem(STORAGE_KEY);
   if (cached) {
     try {

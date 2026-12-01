@@ -3,11 +3,23 @@ import ReactDOM from 'react-dom/client';
 import { App } from './App';
 import './index.css';
 
-// Register PWA Service Worker
+// Register PWA Service Worker with automatic update detection
 if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/sw.js').then(
-      (reg) => console.log('ServiceWorker registered with scope: ', reg.scope),
+    const hadController = Boolean(navigator.serviceWorker.controller);
+    let refreshing = false;
+
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (hadController && !refreshing) {
+        refreshing = true;
+        window.location.reload();
+      }
+    });
+
+    navigator.serviceWorker.register('/sw.js', { updateViaCache: 'none' }).then(
+      (reg) => {
+        reg.update().catch(() => {});
+      },
       (err) => console.log('ServiceWorker registration failed: ', err)
     );
   });
