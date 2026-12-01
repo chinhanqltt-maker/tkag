@@ -4,7 +4,7 @@ import { findDuplicates } from './services/dataAggregator';
 import { FilterState, Facility } from './types';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
-import { AuthGate, logoutUser, isUserAuthenticated } from './components/AuthGate';
+import { AuthGate, logoutUser, isUserAuthenticated, getRemainingAuthSeconds } from './components/AuthGate';
 import { AdminAuthProvider, useAdminAuth } from './contexts/AdminAuthContext';
 import { PwaInstallPrompt } from './components/PwaInstallPrompt';
 import { SyncModal } from './components/SyncModal';
@@ -31,11 +31,44 @@ function AppContent() {
   const [inspectingFacility, setInspectingFacility] = useState<Facility | null>(null);
   const [facilityFilterOverride, setFacilityFilterOverride] = useState<Partial<FilterState>>({});
   const [isAuthenticated, setIsAuthenticated] = useState<boolean>(() => isUserAuthenticated());
+  const [sessionExpired, setSessionExpired] = useState<boolean>(false);
+  const [remainingSeconds, setRemainingSeconds] = useState<number>(() => getRemainingAuthSeconds());
+
+  // Enforce 15-minute session timeout automatically
+  useEffect(() => {
+    if (!isAuthenticated) return;
+
+    const checkSession = () => {
+      if (!isUserAuthenticated()) {
+        lockAdmin();
+        logoutUser();
+        setSessionExpired(true);
+        setIsAuthenticated(false);
+        setRemainingSeconds(0);
+      } else {
+        setRemainingSeconds(getRemainingAuthSeconds());
+      }
+    };
+
+    checkSession();
+    const interval = setInterval(checkSession, 1000);
+    window.addEventListener('focus', checkSession);
+    window.addEventListener('storage', checkSession);
+    document.addEventListener('visibilitychange', checkSession);
+
+    return () => {
+      clearInterval(interval);
+      window.removeEventListener('focus', checkSession);
+      window.removeEventListener('storage', checkSession);
+      document.removeEventListener('visibilitychange', checkSession);
+    };
+  }, [isAuthenticated, lockAdmin]);
 
   const handleLogout = () => {
     if (window.confirm('Bạn có chắc muốn khoá hệ thống / đăng xuất?')) {
       lockAdmin();
       logoutUser();
+      setSessionExpired(false);
       setIsAuthenticated(false);
     }
   };
@@ -71,7 +104,16 @@ function AppContent() {
   };
 
   if (!isAuthenticated) {
-    return <AuthGate onAuthenticated={() => setIsAuthenticated(true)} />;
+    return (
+      <AuthGate
+        sessionExpired={sessionExpired}
+        onAuthenticated={() => {
+          setSessionExpired(false);
+          setRemainingSeconds(getRemainingAuthSeconds());
+          setIsAuthenticated(true);
+        }}
+      />
+    );
   }
 
   return (
@@ -92,6 +134,7 @@ function AppContent() {
           totalFacilities={store.facilities.length}
           lastUpdated={store.lastUpdated}
           onLogout={handleLogout}
+          remainingSeconds={remainingSeconds}
         />
 
       {/* Main Content Area */}

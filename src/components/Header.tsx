@@ -35,6 +35,7 @@ interface HeaderProps {
   totalFacilities: number;
   lastUpdated: string;
   onLogout?: () => void;
+  remainingSeconds?: number;
 }
 
 export const Header: React.FC<HeaderProps> = ({
@@ -48,10 +49,18 @@ export const Header: React.FC<HeaderProps> = ({
   onOpenDuplicates,
   totalFacilities,
   lastUpdated,
-  onLogout
+  onLogout,
+  remainingSeconds
 }) => {
   const fileInputRef = useRef<HTMLInputElement>(null);
   const { isAdminUnlocked, openAdminPrompt, lockAdmin } = useAdminAuth();
+
+  const formatRemaining = (secs?: number) => {
+    if (secs === undefined || secs <= 0) return '';
+    const m = Math.floor(secs / 60);
+    const s = secs % 60;
+    return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+  };
 
   const handleFileUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const files = e.target.files;
@@ -174,10 +183,13 @@ export const Header: React.FC<HeaderProps> = ({
             {onLogout && (
               <button
                 onClick={onLogout}
-                className="rounded-lg bg-blue-950/60 p-1.5 text-amber-300 hover:bg-red-900/60 hover:text-red-200 transition-colors"
-                title="Khóa hệ thống / Đăng xuất"
+                className="inline-flex items-center gap-1 rounded-lg bg-blue-950/60 px-2 py-1 text-[11px] font-mono font-semibold text-amber-300 hover:bg-red-900/60 hover:text-red-200 transition-colors cursor-pointer"
+                title="Thời gian còn lại của phiên (tự động khóa sau 15 phút) — Nhấp để khóa ngay"
               >
                 <Lock className="h-3.5 w-3.5" />
+                {remainingSeconds !== undefined && remainingSeconds > 0 && (
+                  <span className="hidden sm:inline">{formatRemaining(remainingSeconds)}</span>
+                )}
               </button>
             )}
           </div>

@@ -1,18 +1,50 @@
 import React, { useState } from 'react';
-import { Lock, Eye, EyeOff, ShieldCheck, ArrowRight, KeyRound, AlertCircle } from 'lucide-react';
+import { Lock, Eye, EyeOff, ShieldCheck, ArrowRight, KeyRound, AlertCircle, Clock } from 'lucide-react';
 
-const AUTH_STORAGE_KEY = 'QLTT_AG_AUTH_SESSION_V2';
+const AUTH_STORAGE_KEY = 'QLTT_AG_AUTH_SESSION_V3';
+const LEGACY_AUTH_KEY = 'QLTT_AG_AUTH_SESSION_V2';
 const CORRECT_PASSWORD = 'qlttag';
+export const SESSION_DURATION_MS = 15 * 60 * 1000; // 15 phút
+
+function clearLegacyAuth() {
+  try {
+    sessionStorage.removeItem(LEGACY_AUTH_KEY);
+    localStorage.removeItem(LEGACY_AUTH_KEY);
+  } catch {}
+}
+
+export function getAuthExpiry(): number | null {
+  clearLegacyAuth();
+  try {
+    const raw = localStorage.getItem(AUTH_STORAGE_KEY) || sessionStorage.getItem(AUTH_STORAGE_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw);
+    if (parsed?.authenticated === true && typeof parsed.expiresAt === 'number' && parsed.expiresAt > Date.now()) {
+      return parsed.expiresAt;
+    }
+    localStorage.removeItem(AUTH_STORAGE_KEY);
+    sessionStorage.removeItem(AUTH_STORAGE_KEY);
+  } catch {
+    try {
+      localStorage.removeItem(AUTH_STORAGE_KEY);
+      sessionStorage.removeItem(AUTH_STORAGE_KEY);
+    } catch {}
+  }
+  return null;
+}
 
 export function isUserAuthenticated(): boolean {
-  try {
-    return sessionStorage.getItem(AUTH_STORAGE_KEY) === 'authenticated' || localStorage.getItem(AUTH_STORAGE_KEY) === 'authenticated';
-  } catch {
-    return false;
-  }
+  return getAuthExpiry() !== null;
+}
+
+export function getRemainingAuthSeconds(): number {
+  const expiry = getAuthExpiry();
+  if (!expiry) return 0;
+  return Math.max(0, Math.ceil((expiry - Date.now()) / 1000));
 }
 
 export function logoutUser(): void {
+  clearLegacyAuth();
   try {
     sessionStorage.removeItem(AUTH_STORAGE_KEY);
     localStorage.removeItem(AUTH_STORAGE_KEY);
@@ -23,13 +55,13 @@ export function logoutUser(): void {
 
 interface AuthGateProps {
   onAuthenticated: () => void;
+  sessionExpired?: boolean;
 }
 
-export const AuthGate: React.FC<AuthGateProps> = ({ onAuthenticated }) => {
+export const AuthGate: React.FC<AuthGateProps> = ({ onAuthenticated, sessionExpired = false }) => {
   const [passwordInput, setPasswordInput] = useState('');
   const [showPassword, setShowPassword] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
-  const [rememberMe, setRememberMe] = useState(true);
   const [shake, setShake] = useState(false);
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -38,10 +70,15 @@ export const AuthGate: React.FC<AuthGateProps> = ({ onAuthenticated }) => {
 
     if (cleanInput === CORRECT_PASSWORD) {
       setErrorMsg('');
-      if (rememberMe) {
-        localStorage.setItem(AUTH_STORAGE_KEY, 'authenticated');
-      } else {
-        sessionStorage.setItem(AUTH_STORAGE_KEY, 'authenticated');
+      const payload = JSON.stringify({
+        authenticated: true,
+        expiresAt: Date.now() + SESSION_DURATION_MS
+      });
+      try {
+        localStorage.setItem(AUTH_STORAGE_KEY, payload);
+        sessionStorage.setItem(AUTH_STORAGE_KEY, payload);
+      } catch (err) {
+        console.error(err);
       }
       onAuthenticated();
     } else {
@@ -124,6 +161,13 @@ export const AuthGate: React.FC<AuthGateProps> = ({ onAuthenticated }) => {
             </div>
           </div>
 
+          {sessionExpired && (
+            <div className="flex items-center gap-2 p-3 rounded-xl bg-amber-500/20 border border-amber-400/40 text-amber-200 text-xs font-medium">
+              <Clock className="h-4 w-4 text-amber-300 shrink-0" />
+              <span>Phiên làm việc 15 phút đã hết hạn. Vui lòng nhập lại mật khẩu để tiếp tục.</span>
+            </div>
+          )}
+
           {errorMsg && (
             <div className="flex items-center gap-2 p-3 rounded-xl bg-red-500/20 border border-red-500/40 text-red-200 text-xs font-medium animate-fadeIn">
               <AlertCircle className="h-4 w-4 text-red-400 shrink-0" />
@@ -131,16 +175,9 @@ export const AuthGate: React.FC<AuthGateProps> = ({ onAuthenticated }) => {
             </div>
           )}
 
-          <div className="flex items-center justify-between text-xs pt-1">
-            <label className="flex items-center gap-2 cursor-pointer text-slate-300 hover:text-white select-none">
-              <input
-                type="checkbox"
-                checked={rememberMe}
-                onChange={e => setRememberMe(e.target.checked)}
-                className="rounded border-slate-700 bg-slate-950 text-amber-500 focus:ring-amber-400 h-4 w-4"
-              />
-              <span>Ghi nhớ trên thiết bị này</span>
-            </label>
+          <div className="flex items-center gap-2 text-[11px] text-slate-400 pt-1">
+            <Clock className="h-3.5 w-3.5 text-amber-400 shrink-0" />
+            <span>Tự động khóa và yêu cầu đăng nhập lại sau mỗi <strong className="text-slate-200">15 phút</strong>.</span>
           </div>
 
           <button
